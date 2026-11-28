@@ -1,6 +1,52 @@
 {
  "entries": [
   {
+   "date": "2026-11-28",
+   "title": "No changes — 9 houses fit",
+   "lede": "Nothing new, no price moves and nothing went off the market today. Top of the list is still 7612 E Dusty Boot Rd, Prescott Valley at $2,319. Nov 28 browser pass: no new 4+ BR or 4 BR + den listings, no new 3 BR + flex room or 2 BR garage listings, and nothing newly gone. All 4+ BR houses on Apartments.com, Zumper, HotPads, Trulia, Zillow, Realtor.com, Peak and PPM were already tracked. 4 BR 6529 E Falon Ln in Prescott Valley shows Pending on Realtor.com. The search now also covers 2-bedroom rentals (houses, apartments, condos, townhomes, duplexes) with a garage, or a carport the listing says has an electrical outlet or EV charger: 3 with a garage, listed separately and not counted in the 9.",
+   "browser": [],
+   "borderline": [],
+   "plus3": [],
+   "plus2": [
+    {
+     "text": "2843 Horizon Hills Dr, Prescott, SINGLE FAMILY: 2 BR + garage, $1,850, 7 min to ERAU; listing says: \"Parking: Attached Garage\"",
+     "href": "https://www.zillow.com/homedetails/2843-Horizon-Hills-Dr-Prescott-AZ-86305/112340515_zpid/"
+    },
+    {
+     "text": "6161 N Old McDonald Dr APT A, Prescott Valley, APARTMENT: 2 BR + garage, $1,500, 14 min to ERAU; listing says: \"1 car attached garage, auto garage door opener\"",
+     "href": "https://www.zillow.com/homedetails/6161-N-Old-McDonald-Dr-APT-A-Prescott-Valley-AZ-86314/465927902_zpid/"
+    },
+    {
+     "text": "1281 Tanglewood Rd, Prescott, SINGLE FAMILY: 2 BR + garage, $2,195, 19 min to ERAU; listing says: \"Outside, the two large decks catch the trees and the evening air, and the two-car garage keeps parking simple in the garage or directly in front of it (the driveway is shared)\"",
+     "href": "https://www.zillow.com/homedetails/1281-Tanglewood-Rd-Prescott-AZ-86303/8740222_zpid/"
+    }
+   ],
+   "new": [],
+   "changed": [],
+   "gone": [
+    {
+     "text": "3131 N  Main St # J107, Prescott Valley (2 BR with garage, not counted) (2 BR · garage, last rent not listed) no longer shows on Zillow",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/homestead-talking-glass/CghmrY/"
+    }
+   ],
+   "reclassified": [],
+   "top": [],
+   "market": "9 houses currently match (5+ BR or 4 + den, within ~35 min of campus). Asking rents run $2,319–$5,500, median $3,895; 2 are at or under the $2,900 reference. 9 are within 25 min; 5 list a move-in date in the Dec 1 window.",
+   "counts": {
+    "active": 9,
+    "new": 0,
+    "changed": 0,
+    "gone": 0,
+    "reclassified": 0,
+    "pending": 0,
+    "plus3": 33,
+    "plus3Strong": 22,
+    "plus3New": 0,
+    "plus2": 50,
+    "plus2New": 3
+   }
+  },
+  {
    "date": "2026-11-27",
    "title": "No changes — 9 houses fit",
    "lede": "Nothing new, no price moves and nothing went off the market today. Top of the list is still 7612 E Dusty Boot Rd, Prescott Valley at $2,319. Nov 27 browser pass: no new 4+ BR or 4 BR + den listings on any portal. 1567 Rycosa Ln (4 BR + family room, $3,200) is no longer on any portal and is marked gone. 1635 Kaibab Loop is still on Apartments.com for rent at $3,499, but Zillow lists the same address for sale at $825,000. 6227 E Bower Ln is still Pending on Realtor.com while Zumper lists $2,450. No new 3 BR + flex room or 2 BR garage listings turned up that the daily refresh does not already carry. The search now also covers 2-bedroom rentals (houses, apartments, condos, townhomes, duplexes) with a garage, or a carport the listing says has an electrical outlet or EV charger: 1 with a garage, listed separately and not counted in the 9.",
