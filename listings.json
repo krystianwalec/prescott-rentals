@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-29",
- "generatedAt": "2026-11-29 12:08 PT",
+ "generatedAt": "2026-11-29 11:58 PT",
  "target": {
   "name": "Embry-Riddle Aeronautical University (Prescott campus)",
   "address": "3700 Willow Creek Rd, Prescott, AZ 86301",
@@ -2449,16 +2449,6 @@
    "driveMin": 5.7
   },
   {
-   "key": "3830 windsong 6202",
-   "address": "3830 N Windsong Dr #6202",
-   "city": "Prescott Valley",
-   "beds": 3,
-   "rent": 2444,
-   "url": "https://www.zillow.com/apartments/prescott-valley-az/the-crossings-at-windsong/CjbBN3/",
-   "reason": "3 BR + extra room, but an apartment/condo unit, not a whole house",
-   "driveMin": 16.2
-  },
-  {
    "key": "4200 viewpoint 3",
    "address": "4200 N Viewpoint Dr #3",
    "city": "Prescott Valley",
@@ -4104,9 +4094,9 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1500,
-   "photo": "https://photos.zillowstatic.com/fp/904bfabb1d0936954700a23a214ba70c-p_h.jpg",
-   "manager": "D&M Investment Properties",
-   "contact": "Melissa Cutter",
+   "photo": "https://photos.zillowstatic.com/fp/904bfabb1d0936954700a23a214ba70c-p_e.jpg",
+   "manager": null,
+   "contact": null,
    "contactPhone": null,
    "lat": 34.570553,
    "lng": -112.4814,
@@ -4154,14 +4144,14 @@
    "pets": "No pets (per listing)",
    "furnished": null,
    "lease": "6 month lease",
-   "parking": "Parking: Carport",
+   "parking": null,
    "lot": null,
-   "denSnippet": "e heart of Prescott, Arizona! This charming home includes 3-bedrooms with a large den and 2 full bathrooms, a dining room, and a laundry room. The home is",
+   "denSnippet": "he heart of Prescott, Arizona! This charming home includes 3-bedrooms with a large den and 2 full bathrooms, a dining room, and a laundry room. The home is",
    "denStrong": true,
    "flexQuote": "3-bedrooms with a large den and 2 full bathrooms",
    "flexRoom": "large den",
-   "parkKind": "carport",
-   "parkQuote": "Parking: Carport",
+   "parkKind": null,
+   "parkQuote": null,
    "parkFlag": null,
    "seniorPhrase": null,
    "midTerm": false,
@@ -4173,31 +4163,10 @@
    "smoking": null,
    "listedDate": "2026-10-15",
    "listedSource": "Zillow (days on Zillow, browser pass)",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-11-22",
-     "event": "Listed for rent",
-     "price": 2100
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Listing removed",
-     "price": 2100
-    },
-    {
-     "date": "2026-10-23",
-     "event": "Price change",
-     "price": 2100
-    },
-    {
-     "date": "2026-10-14",
-     "event": "Listed for rent",
-     "price": 2800
-    }
-   ],
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "$2100 RENT $2700 *ALL UTILITIES INCLUDED* Discover your dream home at 835 West Rosser Street, nestled in the heart of Prescott, Arizona! This charming home includes 3-bedrooms with a large den and 2 full bathrooms, a dining room, and a laundry room. The home is located on a .25 of an acre featuring a large fenced in backyard with and extended patio perfect for entertaining. There is even a 4 seater hot tub that is positioned under string lights providing the perfect ambiance for a Prescott Summer Evening. Step inside to find a well-equipped kitchen featuring modern amenities including a stainl",
+   "descExcerpt": "835 W Rosser St - Prescott, AZ | Rent. Skip to Content (Press Enter) Search Search for homes by location Search 0 Prescott, AZ Market Trends List a Property Business Solutions Moving Center Log In Sign Up Arizona Prescott Houses 86301 835 W Rosser St Share Save 19 Photos Close Save Photos (19) Street View Map To: 835 W Rosser St To: 835 W Rosser St To: 835 W Rosser St Send Message $2,100 3 Beds 2 Baths 1,500 Sqft 835 W Rosser St Prescott, AZ 86301 Send Message 835 W Rosser St Property Highlights Great Price in this area Easy Access to Willowcreek Luxury Living Hot Tub Washer & Dryer Hot Tub Ai",
    "key": "835 rosser",
    "bedsLabel": "3 + large den (per listing)",
    "lastVerified": "2026-11-27",
@@ -4497,117 +4466,6 @@
    "score": 7.5
   },
   {
-   "address": "6234 N Little Papoose Dr",
-   "city": "Prescott Valley",
-   "zip": "86314",
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1257,
-   "photo": "https://photos.zillowstatic.com/fp/da5fdc45523c7cccabf4166de47a2c9a-p_h.jpg",
-   "manager": null,
-   "contact": null,
-   "contactPhone": null,
-   "lat": 34.632034,
-   "lng": -112.3328,
-   "coordSource": "zillow",
-   "rent": 2100,
-   "rentSource": "zillow",
-   "rentNote": null,
-   "sources": [
-    {
-     "name": "Zillow",
-     "key": "browser",
-     "url": "https://www.zillow.com/homedetails/6234-N-Little-Papoose-Dr-Prescott-Valley-AZ-86314/8731875_zpid/",
-     "kind": "listing"
-    }
-   ],
-   "url": "https://www.zillow.com/homedetails/6234-N-Little-Papoose-Dr-Prescott-Valley-AZ-86314/8731875_zpid/",
-   "availableIso": "now",
-   "availableRaw": "Available now",
-   "availFit": "ideal",
-   "availNote": "Available around Dec 1 (ideal)",
-   "deposit": 3150,
-   "depositText": null,
-   "fees": [],
-   "utilities": {
-    "water": "tenant",
-    "sewer": "tenant",
-    "trash": "tenant",
-    "gas": "tenant",
-    "electric": "tenant",
-    "internet": null,
-    "landscaping": null,
-    "hoa": null
-   },
-   "utilitiesText": "Tenant pays: water, sewer, trash, gas, electric; not listed: internet, landscaping",
-   "pets": null,
-   "furnished": null,
-   "lease": "1-year Lease",
-   "parking": "two-car garage",
-   "lot": null,
-   "denSnippet": "with two exit gates, offering plenty of room to enjoy the outdoors. Additional Bonus: An approximately 800-square-foot building is also located on the pro",
-   "denStrong": true,
-   "flexQuote": "Additional Bonus: An approximately 800-square-foot building is also located on the property and may be available to rent for an additional fee, offering extra space for your needs",
-   "flexRoom": "bonus",
-   "parkKind": "garage",
-   "parkQuote": "The attached two-car garage provides parking and additional storage space",
-   "parkFlag": null,
-   "seniorPhrase": null,
-   "midTerm": false,
-   "studentRefusal": null,
-   "studentFlags": [],
-   "studentPositive": null,
-   "vacation": false,
-   "perRoom": false,
-   "smoking": "no smoking",
-   "listedDate": "2026-10-24",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-10-25",
-     "event": "Listed for rent",
-     "price": 2100
-    }
-   ],
-   "undisclosed": false,
-   "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Spacious 3-Bedroom, 2-Bath Home in a Quiet Prescott Valley Neighborhood Enjoy comfortable living in this 3-bedroom, 2-bath single-family home located in a quiet Prescott Valley neighborhood. The open floor plan creates a welcoming flow between the living room, dining area, and kitchen, making it easy to relax or entertain. The home features newly carpeted floors in all three bedrooms and easy-to-maintain tile flooring throughout the main living areas. The kitchen is equipped with a side-by-side refrigerator and a gas oven and stovetop. A dedicated laundry niche includes a washer and gas dryer ",
-   "key": "6234 little papoose",
-   "bedsLabel": "3 + bonus (per listing)",
-   "lastVerified": "2026-11-08",
-   "manualNotes": [
-    "Nov 1 browser pass: still on Zillow exact-3 house search cards at $2,100. Detail fetch was blocked earlier; kept active from browser search sighting (not gone).",
-    "Nov 3 browser pass: HotPads and Zillow $2,100."
-   ],
-   "manual": true,
-   "pending": false,
-   "manualFirstSeen": "2026-10-24",
-   "viaBrowser": [
-    "Zillow"
-   ],
-   "driveMin": 13.4,
-   "driveMi": 8.0,
-   "driveVia": "https://router.project-osrm.org",
-   "bedCategory": "3flex",
-   "studentFlagsSerious": [],
-   "id": "6234-little-papoose",
-   "status": "active",
-   "lastSeen": "2026-11-29",
-   "firstSeen": "2026-10-24",
-   "utilSummary": "Tenant pays: water, sewer, trash, gas, electric; not listed: internet, landscaping",
-   "far": false,
-   "priceHistory": [
-    {
-     "date": "2026-10-25",
-     "from": 1800,
-     "to": 2100
-    }
-   ],
-   "daysOnMarket": 36,
-   "domBasis": "since listed 2026-10-24 (per Zillow)",
-   "score": 7.5
-  },
-  {
    "address": "140 Garden St",
    "city": "Prescott",
    "zip": "86305",
@@ -4713,9 +4571,9 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1679,
-   "photo": "https://photos.zillowstatic.com/fp/fa548fb416c98e3307d7ecd9dba1da06-p_h.jpg",
-   "manager": "Rosenbaum Realty Group",
-   "contact": "Daniel Rosenbaum",
+   "photo": "https://photos.zillowstatic.com/fp/fa548fb416c98e3307d7ecd9dba1da06-p_e.jpg",
+   "manager": "Glow Realty Daniel Rosenbaum",
+   "contact": null,
    "contactPhone": "4805881333",
    "lat": 34.610516,
    "lng": -112.3521,
@@ -4742,7 +4600,7 @@
    ],
    "url": "https://www.zillow.com/homedetails/4696-N-Kirkwood-Ave-Prescott-Valley-AZ-86314/112344307_zpid/",
    "availableIso": "now",
-   "availableRaw": "Available now",
+   "availableRaw": "Available Now",
    "availFit": "ideal",
    "availNote": "Available around Dec 1 (ideal)",
    "deposit": null,
@@ -4761,7 +4619,7 @@
    "utilitiesText": null,
    "pets": "Pet Friendly",
    "furnished": null,
-   "lease": "leaseTerm: 12.00",
+   "lease": null,
    "parking": "2-car garage",
    "lot": null,
    "denSnippet": "nd a cozy dining space w/sliding doors to the back. Versatile den for an office! The large main bedroom has an ensuite with dual sinks, walk-in showe",
@@ -4779,53 +4637,12 @@
    "vacation": false,
    "perRoom": false,
    "smoking": null,
-   "listedDate": "2026-11-25",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-11-25",
-     "event": "Listed for rent",
-     "price": 2700
-    },
-    {
-     "date": "2026-11-24",
-     "event": "Listing removed",
-     "price": 2700
-    },
-    {
-     "date": "2026-11-09",
-     "event": "Listed for rent",
-     "price": 2700
-    },
-    {
-     "date": "2026-11-09",
-     "event": "Listing removed",
-     "price": 2650
-    },
-    {
-     "date": "2026-10-28",
-     "event": "Price change",
-     "price": 2650
-    },
-    {
-     "date": "2026-10-21",
-     "event": "Listed for rent",
-     "price": 2750
-    },
-    {
-     "date": "2026-10-20",
-     "event": "Listing removed",
-     "price": 2700
-    },
-    {
-     "date": "2026-10-08",
-     "event": "Listed for rent",
-     "price": 2700
-    }
-   ],
+   "listedDate": null,
+   "listedSource": null,
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Enjoy a lifestyle of comfort and convenience in this beautiful rental home in the desirable Granville Community! Offering 3 beds, 2 baths, oversized 2-car garage, and well-manicured landscape. The inviting interior showcases high ceilings, warm neutral palette, tons of natural light, tile flooring in common areas, and soft carpet in bedrooms. The open-concept floor plan is sure to impress, perfect for everyday living & entertaining! The fireplace anchors the living space, creating a warm & welcoming space to relax. The kitchen boasts modern appliances, granite counters, ample wood cabinetry, a",
+   "descExcerpt": "4696 N Kirkwood Avenue # - Prescott Valley, AZ | Rent. Skip to Content (Press Enter) Search Search for homes by location Search 0 Prescott Valley, AZ Market Trends List a Property Business Solutions Moving Center Log In Sign Up Arizona Prescott Valley Houses 86314 4696 N Kirkwood Avenue # Share Save 32 Photos Close Save Photos (32) Street View Map To: 4696 N Kirkwood Avenue # To: 4696 N Kirkwood Avenue # To: 4696 N Kirkwood Avenue # Send Message $2,700 3 Beds 2 Baths 1,679 Sqft 4696 N Kirkwood Avenue # Prescott Valley, AZ 86314 Granville Send Message 4696 N Kirkwood Avenue # Property Highlight",
    "key": "4696 kirkwood",
    "driveMin": 14.4,
    "driveMi": 8.2,
@@ -4840,8 +4657,8 @@
    "utilSummary": "Utilities: not listed",
    "far": false,
    "priceHistory": [],
-   "daysOnMarket": 4,
-   "domBasis": "since listed 2026-11-25 (per Zillow)",
+   "daysOnMarket": 7,
+   "domBasis": "since first seen by this tracker (2026-11-22)",
    "score": 7.5
   },
   {
@@ -6260,6 +6077,111 @@
    "score": 5.0
   },
   {
+   "address": "6234 N Little Papoose Dr",
+   "city": "Prescott Valley",
+   "zip": "86314",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1257,
+   "photo": "https://photos.zillowstatic.com/fp/da5fdc45523c7cccabf4166de47a2c9a-p_e.jpg",
+   "manager": null,
+   "contact": null,
+   "contactPhone": null,
+   "lat": 34.632034,
+   "lng": -112.3328,
+   "coordSource": "zillow",
+   "rent": 2100,
+   "rentSource": "zillow",
+   "rentNote": null,
+   "sources": [
+    {
+     "name": "Zillow",
+     "key": "browser",
+     "url": "https://www.zillow.com/homedetails/6234-N-Little-Papoose-Dr-Prescott-Valley-AZ-86314/8731875_zpid/",
+     "kind": "listing"
+    }
+   ],
+   "url": "https://www.zillow.com/homedetails/6234-N-Little-Papoose-Dr-Prescott-Valley-AZ-86314/8731875_zpid/",
+   "availableIso": null,
+   "availableRaw": null,
+   "availFit": "unknown",
+   "availNote": "Availability not listed",
+   "deposit": null,
+   "depositText": null,
+   "fees": [],
+   "utilities": {
+    "water": "tenant",
+    "sewer": "tenant",
+    "trash": "tenant",
+    "gas": "tenant",
+    "electric": "tenant",
+    "internet": null,
+    "landscaping": null,
+    "hoa": null
+   },
+   "utilitiesText": "Tenant pays: water, sewer, trash, gas, electric; not listed: internet, landscaping",
+   "pets": null,
+   "furnished": null,
+   "lease": null,
+   "parking": null,
+   "lot": null,
+   "denSnippet": null,
+   "denStrong": false,
+   "flexQuote": "Additional Bonus: An approximately 800-square-foot building is also located on the property and may be available to rent for an additional fee, offering extra space for your needs",
+   "flexRoom": "bonus",
+   "parkKind": null,
+   "parkQuote": null,
+   "parkFlag": null,
+   "seniorPhrase": null,
+   "midTerm": false,
+   "studentRefusal": null,
+   "studentFlags": [],
+   "studentPositive": null,
+   "vacation": false,
+   "perRoom": false,
+   "smoking": null,
+   "listedDate": null,
+   "listedSource": null,
+   "sourcePriceHistory": [],
+   "undisclosed": false,
+   "propertyType": "SINGLE_FAMILY",
+   "descExcerpt": "",
+   "key": "6234 little papoose",
+   "bedsLabel": "3 + bonus (per listing)",
+   "lastVerified": "2026-11-08",
+   "manualNotes": [
+    "Nov 1 browser pass: still on Zillow exact-3 house search cards at $2,100. Detail fetch was blocked earlier; kept active from browser search sighting (not gone).",
+    "Nov 3 browser pass: HotPads and Zillow $2,100."
+   ],
+   "manual": true,
+   "pending": false,
+   "manualFirstSeen": "2026-10-24",
+   "viaBrowser": [
+    "Zillow"
+   ],
+   "driveMin": 13.4,
+   "driveMi": 8.0,
+   "driveVia": "https://router.project-osrm.org",
+   "bedCategory": "3flex",
+   "studentFlagsSerious": [],
+   "id": "6234-little-papoose",
+   "status": "active",
+   "lastSeen": "2026-11-29",
+   "firstSeen": "2026-10-24",
+   "utilSummary": "Tenant pays: water, sewer, trash, gas, electric; not listed: internet, landscaping",
+   "far": false,
+   "priceHistory": [
+    {
+     "date": "2026-10-25",
+     "from": 1800,
+     "to": 2100
+    }
+   ],
+   "daysOnMarket": 36,
+   "domBasis": "since first seen by this tracker (2026-10-24)",
+   "score": 5.0
+  },
+  {
    "address": "7551 E Dusty Boot Rd",
    "city": "Prescott Valley",
    "zip": null,
@@ -6611,9 +6533,9 @@
    "beds": 3,
    "baths": 3,
    "sqft": 2577,
-   "photo": "https://photos.zillowstatic.com/fp/6b844a28aa2532b9d7b1a9746b5cdfe7-p_h.jpg",
+   "photo": "https://photos.zillowstatic.com/fp/6b844a28aa2532b9d7b1a9746b5cdfe7-p_e.jpg",
    "manager": null,
-   "contact": "Susan Neal",
+   "contact": null,
    "contactPhone": null,
    "lat": 34.612328,
    "lng": -112.364334,
@@ -6634,11 +6556,9 @@
    "availableRaw": "Available now",
    "availFit": "ideal",
    "availNote": "Available around Dec 1 (ideal)",
-   "deposit": 3995,
+   "deposit": null,
    "depositText": null,
-   "fees": [
-    "application $3,995"
-   ],
+   "fees": [],
    "utilities": {
     "water": null,
     "sewer": null,
@@ -6653,14 +6573,14 @@
    "pets": "No pets; may approve an exception for a small dog over age two (pet interview, additional deposit and fee)",
    "furnished": "Unfurnished",
    "lease": "Minimum 6-month lease",
-   "parking": "Parking: Attached Garage",
-   "lot": "9,583 sq ft lot",
-   "denSnippet": "open concept, perfect for entertaining! Solar panels! Split floorplan with additional den and dedicated office space. Perfect home for working remotely, floor",
-   "denStrong": true,
+   "parking": null,
+   "lot": null,
+   "denSnippet": null,
+   "denStrong": false,
    "flexQuote": "Split floorplan with additional den and dedicated office space.",
    "flexRoom": "den",
-   "parkKind": "garage",
-   "parkQuote": "Parking: Attached Garage",
+   "parkKind": null,
+   "parkQuote": null,
    "parkFlag": null,
    "seniorPhrase": null,
    "midTerm": false,
@@ -6669,54 +6589,13 @@
    "studentPositive": null,
    "vacation": false,
    "perRoom": false,
-   "smoking": "no smoking",
-   "listedDate": "2026-11-01",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-11-17",
-     "event": "Listed for rent",
-     "price": 3995
-    },
-    {
-     "date": "2026-11-09",
-     "event": "Listing removed",
-     "price": 3490
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Listed for rent",
-     "price": 3490
-    },
-    {
-     "date": "2026-10-22",
-     "event": "Listing removed",
-     "price": 3490
-    },
-    {
-     "date": "2026-10-06",
-     "event": "Price change",
-     "price": 3490
-    },
-    {
-     "date": "2026-09-08",
-     "event": "Listed for rent",
-     "price": 3590
-    },
-    {
-     "date": "2026-08-16",
-     "event": "Listing removed",
-     "price": 6495
-    },
-    {
-     "date": "2026-05-20",
-     "event": "Listed for rent",
-     "price": 6495
-    }
-   ],
+   "smoking": null,
+   "listedDate": null,
+   "listedSource": "Zillow (listed ~16 hours before the Nov 2 browser pass)",
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Beautiful Furnished Jasper home for rent! 2577 square feet spacious home with high ceilings, kitchen with upgraded 42'' dark stained cabinets, giant waterfall kitchen island, open concept, perfect for entertaining! Solar panels! Split floorplan with additional den and dedicated office space. Perfect home for working remotely, floor to ceiling windows view of Glassford Hill. Modern linear gas fireplace! Enjoy resort-style living with the multi-million-dollar J Club; two pools, gym, hot tub, stellar restaurant and bar! Pickleball! Tennis, fire pits, bocce, game room, clubhouse. Close proximity t",
+   "descExcerpt": "",
    "key": "5746 tyler",
    "bedsLabel": "3 + den and office (per listing)",
    "priceNote": "J Club membership required: +$165/mo on top of rent (per listing)",
@@ -6749,8 +6628,8 @@
      "to": 3995
     }
    ],
-   "daysOnMarket": 28,
-   "domBasis": "since listed 2026-11-01 (per Zillow)",
+   "daysOnMarket": 27,
+   "domBasis": "since first seen by this tracker (2026-11-02)",
    "score": 4.5
   },
   {
@@ -7599,7 +7478,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1441,
-   "photo": "https://photos.zillowstatic.com/fp/08eb1ab87f27beff076ae25ab5a3f3f3-p_h.jpg",
+   "photo": "https://photos.zillowstatic.com/fp/08eb1ab87f27beff076ae25ab5a3f3f3-p_e.jpg",
    "manager": null,
    "contact": null,
    "contactPhone": null,
@@ -7623,33 +7502,31 @@
     }
    ],
    "url": "https://hotpads.com/2750-n-date-creek-dr-prescott-valley-az-86314-u091ym/pad",
-   "availableIso": "2027-01-20",
-   "availableRaw": "Available January 20",
+   "availableIso": "2027-01-11",
+   "availableRaw": "Available January 11",
    "availFit": "late",
-   "availNote": "Available 2027-01-20: after mid-Dec target",
-   "deposit": 2000,
+   "availNote": "Available 2027-01-11: after mid-Dec target",
+   "deposit": null,
    "depositText": null,
-   "fees": [
-    "cleaning $200"
-   ],
+   "fees": [],
    "utilities": {
-    "water": "included",
+    "water": null,
     "sewer": null,
-    "trash": "included",
+    "trash": null,
     "gas": null,
-    "electric": "tenant",
-    "internet": "tenant",
+    "electric": null,
+    "internet": null,
     "landscaping": null,
     "hoa": null
    },
-   "utilitiesText": "utilities: Garbage, Water",
-   "pets": "No cats",
+   "utilitiesText": null,
+   "pets": null,
    "furnished": null,
-   "lease": "12 month lease",
-   "parking": "Parking: Off Street",
+   "lease": null,
+   "parking": null,
    "lot": null,
-   "denSnippet": "Available January 2027. 3 bedroom, 2 bathroom, (large den with double doors and closet is the 3rd bedroom). Water and trash ser",
-   "denStrong": true,
+   "denSnippet": null,
+   "denStrong": false,
    "flexQuote": "den is the 3rd bedroom (per browser pass)",
    "flexRoom": "den",
    "parkKind": null,
@@ -7662,19 +7539,13 @@
    "studentPositive": null,
    "vacation": false,
    "perRoom": false,
-   "smoking": "no smoking",
-   "listedDate": "2026-10-16",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-10-16",
-     "event": "Listed for rent",
-     "price": 2100
-    }
-   ],
+   "smoking": null,
+   "listedDate": null,
+   "listedSource": null,
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Available January 2027. 3 bedroom, 2 bathroom, (large den with double doors and closet is the 3rd bedroom). Water and trash service included with rent. Tenant responsible for electric and internet, TV etc. Central heat and AC. Large fully fenced backyard, low maintenance yard, covered patio with storage room, backyard shop with AC, and front porch with large shade tree. Interior laundry room. Dog upon approval with extra deposit. Available for 12 month lease. Currently occupied. DO NOT DISTURB THE TENANTS. 12 month lease. Additional deposit, photo and description of dog required for approval. ",
+   "descExcerpt": "",
    "key": "2750 date creek",
    "bedsLabel": "3 BR + den? (borderline)",
    "flexWeak": true,
@@ -7700,11 +7571,11 @@
    "status": "active",
    "lastSeen": "2026-11-29",
    "firstSeen": "2026-10-24",
-   "utilSummary": "Included: water, trash; Tenant pays: electric, internet; not listed: sewer, gas, landscaping",
+   "utilSummary": "Utilities: not listed",
    "far": false,
    "priceHistory": [],
-   "daysOnMarket": 44,
-   "domBasis": "since listed 2026-10-16 (per Zillow)",
+   "daysOnMarket": 36,
+   "domBasis": "since first seen by this tracker (2026-10-24)",
    "score": 2.0
   },
   {
@@ -7714,9 +7585,9 @@
    "beds": 3,
    "baths": 3,
    "sqft": 2173,
-   "photo": "https://photos.zillowstatic.com/fp/f4540e8e533f4843844b2c7fc4c944c5-p_h.jpg",
-   "manager": "Glow Realty",
-   "contact": "Property Manager",
+   "photo": "https://photos.zillowstatic.com/fp/f4540e8e533f4843844b2c7fc4c944c5-p_e.jpg",
+   "manager": null,
+   "contact": null,
    "contactPhone": "4805361969",
    "lat": 34.745396,
    "lng": -112.57746,
@@ -7749,10 +7620,10 @@
    ],
    "url": "https://www.apartments.com/13912-grey-bears-trail-prescott-az/p0x9vst/",
    "availableIso": "now",
-   "availableRaw": "Available now",
+   "availableRaw": "Available Now",
    "availFit": "ideal",
    "availNote": "Available around Dec 1 (ideal)",
-   "deposit": 3675,
+   "deposit": null,
    "depositText": null,
    "fees": [],
    "utilities": {
@@ -7766,17 +7637,17 @@
     "hoa": null
    },
    "utilitiesText": null,
-   "pets": "No pets",
+   "pets": "No Pets",
    "furnished": "furnishing optional (per listing)",
-   "lease": "leaseTerm: Contact For Details",
-   "parking": "Parking: Garage",
+   "lease": null,
+   "parking": null,
    "lot": "2.11 acres",
    "denSnippet": null,
    "denStrong": false,
    "flexQuote": "the third-bedroom loft includes a closet, full bathroom, and private balcony",
    "flexRoom": "loft",
-   "parkKind": "garage",
-   "parkQuote": "parkingFeatures: Garage",
+   "parkKind": null,
+   "parkQuote": null,
    "parkFlag": null,
    "seniorPhrase": null,
    "midTerm": false,
@@ -7786,38 +7657,12 @@
    "vacation": false,
    "perRoom": false,
    "smoking": null,
-   "listedDate": "2026-08-19",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-09-15",
-     "event": "Price change",
-     "price": 3675
-    },
-    {
-     "date": "2026-08-20",
-     "event": "Listed for rent",
-     "price": 3875
-    },
-    {
-     "date": "2026-03-06",
-     "event": "Listing removed",
-     "price": 3875
-    },
-    {
-     "date": "2026-02-11",
-     "event": "Price change",
-     "price": 3875
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Listed for rent",
-     "price": 4000
-    }
-   ],
+   "listedDate": null,
+   "listedSource": null,
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Discover luxury country living in this custom-built Lindal cedar home in the highly desirable Inscription Canyon Ranch. Situated on 2.11 acres of horse property with no HOA, this beautiful rental offers privacy, space, and modern upgrades just minutes from town. The 2,173 sq ft home features soaring beamed ceilings, skylights, abundant natural light, and a fully renovated interior. Spa-inspired bathrooms include three walk-in showers, a stand-alone soaking tub, vanity area, and granite countertops. The chef's kitchen features custom white cabinetry, Cambria quartz countertops, an oversized isl",
+   "descExcerpt": "13912 Grey Bears Trail - Prescott, AZ | Rent. Skip to Content (Press Enter) Search Search for homes by location Search 0 Prescott, AZ Market Trends List a Property Business Solutions Moving Center Log In Sign Up Arizona Prescott Houses 86305 13912 Grey Bears Trail Share Save 42 Photos Close Save Photos (42) Street View Map To: 13912 Grey Bears Trail (480) 536-1969 To: 13912 Grey Bears Trail (480) 536-1969 To: 13912 Grey Bears Trail (480) 536-1969 (480) 536-1969 Send Message $3,675 3 Beds 3 Baths 2,173 Sqft 13912 Grey Bears Trail Prescott, AZ 86305 (480) 536-1969 Send Message 13912 Grey Bears T",
    "key": "13912 grey bears",
    "bedsLabel": "3 BR + loft? (borderline)",
    "flexWeak": true,
@@ -7845,8 +7690,8 @@
    "utilSummary": "Included: electric; not listed: water, sewer, trash, gas, internet, landscaping",
    "far": true,
    "priceHistory": [],
-   "daysOnMarket": 102,
-   "domBasis": "since listed 2026-08-19 (per Zillow)",
+   "daysOnMarket": 36,
+   "domBasis": "since first seen by this tracker (2026-10-24)",
    "score": 1.5
   },
   {
@@ -7856,9 +7701,9 @@
    "beds": 3,
    "baths": 4,
    "sqft": 2773,
-   "photo": "https://photos.zillowstatic.com/fp/0f9674a2f332cb7fd72776ddc29b01b7-p_h.jpg",
-   "manager": "Symmetry Realty Brokerage",
-   "contact": "Jessica Osborn",
+   "photo": "https://photos.zillowstatic.com/fp/0f9674a2f332cb7fd72776ddc29b01b7-p_e.jpg",
+   "manager": "Arizona Property Brokerage Jessica Osborn",
+   "contact": null,
    "contactPhone": null,
    "lat": 34.7553,
    "lng": -112.56861,
@@ -7886,7 +7731,7 @@
    ],
    "url": "https://www.apartments.com/5790-w-three-forks-rd-prescott-az/hxkssz3/",
    "availableIso": "now",
-   "availableRaw": "Available now",
+   "availableRaw": "Available Now",
    "availFit": "ideal",
    "availNote": "Available around Dec 1 (ideal)",
    "deposit": null,
@@ -7905,7 +7750,7 @@
    "utilitiesText": null,
    "pets": "Pet Friendly",
    "furnished": null,
-   "lease": "leaseTerm: 6.00",
+   "lease": null,
    "parking": "3-car garage",
    "lot": null,
    "denSnippet": "5-built home available for lease, offering 3 bedrooms, 3.5 bathrooms, a flexible bonus room, and an oversized 3-car garage on a spacious 0.76-acre corner lot. De",
@@ -7923,18 +7768,12 @@
    "vacation": false,
    "perRoom": false,
    "smoking": null,
-   "listedDate": "2026-09-16",
-   "listedSource": "Zillow",
-   "sourcePriceHistory": [
-    {
-     "date": "2026-09-16",
-     "event": "Listed for rent",
-     "price": 4800
-    }
-   ],
+   "listedDate": null,
+   "listedSource": null,
+   "sourcePriceHistory": [],
    "undisclosed": false,
    "propertyType": "SINGLE_FAMILY",
-   "descExcerpt": "Beautiful 2025-built home available for lease, offering 3 bedrooms, 3.5 bathrooms, a flexible bonus room, and an oversized 3-car garage on a spacious 0.76-acre corner lot. Designed for comfortable, low-maintenance living, the home features an open great room with 10-foot ceilings, abundant natural light, white oak flooring throughout, and an electric fireplace. The kitchen includes quartz countertops, premium Bosch appliances, and ample space for everyday living and entertaining. Each bedroom features its own en-suite bathroom, while the private primary suite offers a spacious walk-in shower w",
+   "descExcerpt": "5790 W Three Forks Road # - Prescott, AZ | Rent. Skip to Content (Press Enter) Search Search for homes by location Search 0 Prescott, AZ Market Trends List a Property Business Solutions Moving Center Log In Sign Up Arizona Prescott Houses 86305 5790 W Three Forks Road # Share Save 39 Photos Close Save Photos (39) Street View Map To: 5790 W Three Forks Road # To: 5790 W Three Forks Road # To: 5790 W Three Forks Road # Send Message $4,800 3 Beds 4 Baths 2,773 Sqft 5790 W Three Forks Road # Prescott, AZ 86305 Send Message 5790 W Three Forks Road # Property Highlights Pet Friendly Fitness Center E",
    "key": "5790 three forks",
    "bedsLabel": "3 + bonus/flex room (per listing)",
    "lastVerified": "2026-11-27",
@@ -7964,8 +7803,8 @@
    "utilSummary": "Utilities: not listed",
    "far": true,
    "priceHistory": [],
-   "daysOnMarket": 74,
-   "domBasis": "since listed 2026-09-16 (per Zillow)",
+   "daysOnMarket": 36,
+   "domBasis": "since first seen by this tracker (2026-10-24)",
    "score": 1.0
   },
   {
@@ -10448,11 +10287,6 @@
      "name": "Redfin",
      "key": "redfin",
      "url": "https://www.redfin.com/AZ/Prescott-Valley/4701-N-Norman-Rd-86314/unit-A/home/206651253"
-    },
-    {
-     "name": "Rent Right (AppFolio)",
-     "key": "rentright",
-     "url": "https://rentrightms.appfolio.com/listings/detail/4e663904-4bf3-475f-84a5-eef82cb20408"
     }
    ],
    "url": "https://www.rentable.co/prescott-valley-az/4701-n-norman-rd",
