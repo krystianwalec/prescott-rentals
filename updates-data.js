@@ -1,6 +1,61 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-11-29",
+   "title": "1 new house, 2 price changes — 10 houses fit",
+   "lede": "Today's refresh found 1 new house, 2 price changes. Top of the list is still 7612 E Dusty Boot Rd, Prescott Valley at $2,319.",
+   "browser": [],
+   "borderline": [],
+   "plus3": [],
+   "plus2": [],
+   "new": [
+    {
+     "text": "988 Pinon Oak Dr, Prescott — 5 BR, $4,500, 6 min to ERAU, available 2027-01-01: after mid-dec target",
+     "href": "https://www.zillow.com/homedetails/988-Pinon-Oak-Dr-Prescott-AZ-86305/55632485_zpid/"
+    }
+   ],
+   "changed": [
+    {
+     "text": "1750 S Johnson Ln, Chino Valley (borderline, not counted): $2,300 → $2,200 (down $100)",
+     "href": "https://www.zillow.com/homedetails/1750-S-Johnson-Ln-Chino-Valley-AZ-86323/445725889_zpid/"
+    },
+    {
+     "text": "3818 Vickie Ct #A, Prescott Valley (2 BR with garage, not counted): $1,295 → $1,395 (up $100)",
+     "href": "https://www.zillow.com/homedetails/3818-Vickie-Ct-A-Prescott-Valley-AZ-86314/465677491_zpid/"
+    }
+   ],
+   "gone": [
+    {
+     "text": "485 Serenity Ct Unit A, Chino Valley (2 BR with garage, not counted) (2 BR · garage, last $1,595) no longer shows on Redfin",
+     "href": "https://www.redfin.com/AZ/Chino-Valley/485-Serenity-Ct-86323/unit-A/home/206261717"
+    },
+    {
+     "text": "8507 E Leigh Dr, Prescott Valley (2 BR with garage, not counted) (2 BR · garage, last $1,450) no longer shows on Rentable, Zillow, Redfin, Craigslist",
+     "href": "https://www.rentable.co/prescott-valley-az/8507-e-leigh-dr"
+    },
+    {
+     "text": "Superstition Lane, Prescott Valley (2 BR with garage, not counted) (2 BR · garage, last $1,600) no longer shows on Craigslist",
+     "href": "https://www.craigslist.org/view/d/prescott-valley-superstition-lane-bear/n7XEgvxmSwhrXe2ELZ5oGY"
+    }
+   ],
+   "reclassified": [],
+   "top": [],
+   "market": "10 houses currently match (5+ BR or 4 + den, within ~35 min of campus). Asking rents run $2,319–$5,500, median $3,947; 2 are at or under the $2,900 reference. 10 are within 25 min; 5 list a move-in date in the Dec 1 window.",
+   "counts": {
+    "active": 10,
+    "new": 1,
+    "changed": 2,
+    "gone": 0,
+    "reclassified": 0,
+    "pending": 0,
+    "plus3": 33,
+    "plus3Strong": 22,
+    "plus3New": 0,
+    "plus2": 47,
+    "plus2New": 0
+   }
+  },
+  {
    "date": "2026-11-28",
    "title": "No changes — 9 houses fit",
    "lede": "Nothing new, no price moves and nothing went off the market today. Top of the list is still 7612 E Dusty Boot Rd, Prescott Valley at $2,319. Nov 28 browser pass: no new 4+ BR or 4 BR + den listings, no new 3 BR + flex room or 2 BR garage listings, and nothing newly gone. All 4+ BR houses on Apartments.com, Zumper, HotPads, Trulia, Zillow, Realtor.com, Peak and PPM were already tracked. 4 BR 6529 E Falon Ln in Prescott Valley shows Pending on Realtor.com. The search now also covers 2-bedroom rentals (houses, apartments, condos, townhomes, duplexes) with a garage, or a carport the listing says has an electrical outlet or EV charger: 3 with a garage, listed separately and not counted in the 9.",
