@@ -4,14 +4,12 @@
   const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const money = (n) => (n == null || n === "" ? null : "$" + Number(n).toLocaleString("en-US"));
   const NL = '<span class="nl">not listed</span>';
-  const COLORS = { "6plus": "#6a3d9a", "5": "#1f6f6a", "4den": "#d4a017", border: "#8a94a6", "3flex": "#e8743b", "2gar": "#2b6cb0" };
-  const BCLASS = { "6plus": "b6", "5": "b5", "4den": "b4", border: "bb", "3flex": "b3", "2gar": "b2" };
-  const P3_STROKE = "#7a2e0e"; // 3 + extra rooms: orange dot with a dark ring
-  const P2_STROKE = "#1a365d"; // 2 BR + garage: blue dot with a dark ring
+  const COLORS = { ev: "#145c3e", garage: "#2b6cb0", "2gar": "#2b6cb0", possible: "#d4a017", other2: "#8a94a6" };
+  const BCLASS = { ev: "bev", garage: "bgar", "2gar": "bgar", possible: "bposs", other2: "bother" };
   const FIT = { ideal: "Move-in fits (~Dec 1)", early: "Available early (overlap)", late: "Available after mid-Dec", unknown: "Move-in date not listed" };
   const UTIL_ORDER = ["water", "sewer", "trash", "gas", "electric", "internet", "landscaping", "hoa"];
 
-  let DATA = null, ALL = [], BORDER = [], PLUS3 = [], PLUS2 = [], PLUS2CP = [], map, layer, markers = {};
+  let DATA = null, ALL = [], POSSIBLE = [], OTHER2 = [], map, layer, markers = {};
 
   function loadJSON(url, fallback) {
     return fetch(url, { cache: "no-store" }).then((r) => { if (!r.ok) throw 0; return r.json(); }).catch(() => fallback);
@@ -24,8 +22,28 @@
 
   function radius(rent) {
     if (!rent) return 6;
-    const t = Math.max(0, Math.min(1, (rent - 2000) / 2500));
+    const t = Math.max(0, Math.min(1, (rent - 1200) / 2000));
     return 7 + t * 13;
+  }
+
+  function evBadge(l) {
+    const label = l.evLabel || (l.evTier === "ev" ? "EV charger / outlet" : l.evTier === "garage" || l.bedCategory === "garage" || l.bedCategory === "2gar" ? "Private garage" : l.bedCategory === "possible" ? "Carport / driveway (confirm outlet)" : "Shared / lot parking");
+    const cls = l.evTier === "ev" || l.evKind === "ev-charger" || l.evKind === "ev-240v" || l.evKind === "parking-outlet" || l.evKind === "carport+outlet" ? "ev-yes" : l.evTier === "garage" || l.bedCategory === "garage" || l.bedCategory === "2gar" ? "bgar" : l.bedCategory === "possible" || l.evTier === "possible" ? "ev-unknown" : "bother";
+    return `<span class="badge ${cls}">${esc(label)}</span>`;
+  }
+
+  function typeLabel(pt) {
+    if (!pt) return "";
+    return String(pt).replace(/_/g, " ").toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
+  }
+
+  function typeKey(pt) {
+    const s = String(pt || "").toLowerCase().replace(/_/g, " ");
+    if (/single family|house/.test(s) && !/town|duplex|apt|condo/.test(s)) return "house";
+    if (/townhouse|townhome|duplex|tri-?plex|fourplex/.test(s)) return "town";
+    if (/condo/.test(s)) return "condo";
+    if (/apartment|manufactured|mobile/.test(s)) return "apt";
+    return "";
   }
 
   // ---------------- summary
@@ -34,19 +52,18 @@
     const today = (DATA.asOf || "");
     const newToday = act.filter((l) => l.firstSeen === today).length;
     const gone = ALL.filter((l) => l.status === "gone").length;
-    const five = act.filter((l) => l.bedCategory !== "4den").length;
+    const evN = act.filter((l) => l.evTier === "ev" || /ev-charger|ev-240v|parking-outlet|carport\+outlet/.test(l.evKind || "")).length;
+    const garN = act.filter((l) => l.evTier === "garage" || ((l.bedCategory === "garage" || l.bedCategory === "2gar") && l.evTier !== "ev")).length;
     const near = act.filter((l) => l.driveMin != null && l.driveMin <= DATA.drivePreferred).length;
-    const ideal = act.filter((l) => l.availFit === "ideal").length;
-    const under = act.filter((l) => l.rent && l.rent <= DATA.budgetRef).length;
+    const possN = POSSIBLE.filter((l) => l.status === "active").length;
+    const otherN = OTHER2.filter((l) => l.status === "active").length;
     const stats = [
-      [act.length, `active matches (${five} with 5+ BR, ${act.length - five} 4 + den)`],
+      [act.length, `EV-ready 2-bedrooms on the main list`],
+      [evN, "listing names an EV charger, 240V / NEMA, or parking outlet"],
+      [garN, "private garage (confirm 120V outlet for trickle charge)"],
       [near, `within ${DATA.drivePreferred} min drive of ERAU (est.)`],
-      [ideal, "list a move-in date in the Dec 1 – mid-Dec window"],
-      [under, `asking ≤ ${money(DATA.budgetRef)}/mo (reference only)`],
-      [newToday, `new on ${today}`],
-      [gone, "gone (kept below, flagged)"],
-      [PLUS3.filter((l) => l.status === "active" && !l.flexWeak).length, "3 BR + extra room (separate list, not counted; plus borderline)"],
-      [PLUS2.filter((l) => l.status === "active").length, "2 BR with garage or carport + outlet (separate list, not counted)"],
+      [possN, "possible trickle charge — carport / driveway (confirm outlet)"],
+      [otherN, "other 2-bedrooms (shared or lot parking, collapsed below)"],
     ];
     $("#summary").innerHTML = stats.map(([b, s]) => `<div class="stat"><b>${b}</b><span>${esc(s)}</span></div>`).join("");
     $("#as-of").innerHTML = `Data as of <strong>${esc(DATA.asOf)}</strong> (refreshed ${esc(DATA.generatedAt || "")}). ` +
@@ -69,8 +86,9 @@
         <h3>${esc(e.title)}</h3>
         ${e.lede ? `<p class="lede">${esc(e.lede)}</p>` : ""}
         ${sec("Best fits right now", e.top)}
-        ${sec("New houses that fit", e.new)}
+        ${sec(e.date >= "2026-11-30" ? "New EV-ready 2-bedrooms" : "New houses that fit", e.new)}
         ${sec("Added from the browser pass (sites that block automated fetching)", e.browser)}
+        ${sec("New: possible trickle charge (confirm exterior outlet)", e.possible)}
         ${sec("Borderline: 4 BR + family room / casita (not counted)", e.borderline)}
         ${sec("New: 3 bedrooms + extra room (separate list, not counted)", e.plus3)}
         ${sec("New: 2 bedrooms with garage (separate list, not counted)", e.plus2)}
@@ -108,8 +126,11 @@
     if (!BCLASS[cat]) return "";
     const drive = l.driveMin != null ? `${Math.round(l.driveMin)} min · ${l.driveMi} mi` : null;
     const far = l.driveMin != null && l.driveMin > DATA.drivePreferred;
+    const typ = typeLabel(l.propertyType);
     const badges = [
       `<span class="badge ${BCLASS[cat]}">${esc(l.bedsLabel)}</span>`,
+      evBadge(l),
+      typ ? `<span class="badge via">${esc(typ)}</span>` : "",
       gone ? `<span class="badge gone">Gone ${esc(l.goneDate || "")}</span>` : "",
       !gone && l.firstSeen === DATA.asOf ? '<span class="badge new">New</span>' : "",
       `<span class="badge fit-${l.availFit}">${FIT[l.availFit]}</span>`,
@@ -119,12 +140,7 @@
       l.studentPositive ? '<span class="badge fit-ideal">Students/roommates mentioned OK</span>' : "",
       l.unverified ? '<span class="badge warn">Not re-checked today</span>' : "",
       l.pending ? '<span class="badge warn">Pending</span>' : "",
-      l.weakDen ? '<span class="badge warn">Den wording weak</span>' : "",
-      cat === "3flex" ? '<span class="badge b3">Not counted · 3 BR + extra room</span>' : "",
-      cat === "3flex" && l.flexWeak ? '<span class="badge warn">Borderline: extra room only tagged, or it may be the 3rd bedroom</span>' : "",
-      cat === "2gar" ? `<span class="badge b2">Not counted · 2 BR · ${l.parkKind === "carport+outlet" ? "carport + outlet" : "garage"}</span>` : "",
-      cat === "2gar" && l.parkFlag ? '<span class="badge warn">Garage may be a fee / waitlist / shared — confirm</span>' : "",
-      cat === "2gar" && l.propertyType ? `<span class="badge via">${esc(String(l.propertyType).replace(/_/g, " "))}</span>` : "",
+      l.parkFlag ? '<span class="badge warn">Confirm parking / charging access</span>' : "",
       l.staleAvail ? '<span class="badge warn">Date may be stale</span>' : "",
       l.manual ? `<span class="badge via">Browser pass${l.lastVerified ? " " + esc(l.lastVerified) : ""}</span>` : "",
     ].join("");
@@ -135,7 +151,10 @@
       (l.studentFlags || []).length ? "Listing mentions: " + l.studentFlags.map((f) => `"${esc(f)}"`).join("; ") : "",
       l.studentPositive ? `Mentions: "${esc(l.studentPositive)}"` : "",
     ].filter(Boolean).join("<br>") || "No student/roommate policy in listing — ask";
-    const den = cat === "3flex" ? (l.flexQuote ? `${esc(l.bedsLabel)}: <span class="quote">“${esc(l.flexQuote)}”</span>` : NL) : l.manual && l.denSnippet ? `${esc(l.bedsLabel)}: <span class="quote">“${esc(l.denSnippet)}”</span>` : cat === "4den" ? `4 + den (per listing): <span class="quote">“…${esc(l.denSnippet)}…”</span>` : l.denSnippet ? `<span class="quote">“…${esc(l.denSnippet)}…”</span>` : "—";
+    const evQuote = l.evQuote || l.parkQuote;
+    const evDd = (evQuote ? `<span class="quote">“${esc(evQuote)}”</span>` : (l.parking ? esc(l.parking) : NL))
+      + (l.evNote ? `<div class="meta">${esc(l.evNote)}</div>` : "")
+      + (l.parkFlag && l.parkFlag !== l.evNote ? `<div class="meta">${esc(l.parkFlag)}</div>` : "");
     const dom = l.daysOnMarket != null ? `${l.daysOnMarket} days <span class="meta">(${esc(l.domBasis)})</span>` : NL;
     const avail = l.availableRaw ? `${esc(l.availableRaw)}<br><span class="meta">${esc(l.availNote)}</span>` : NL;
     const notes = [];
@@ -157,18 +176,17 @@
       </header>
       <div class="badges">${badges}</div>
       <dl class="facts">
-        <dt>Beds / baths</dt><dd>${l.beds || "?"} bd / ${l.baths || "?"} ba</dd>
+        <dt>Beds / baths</dt><dd>${l.beds || "?"} bd / ${l.baths || "?"} ba${typ ? ` · ${esc(typ)}` : ""}</dd>
         <dt>Size / lot</dt><dd>${l.sqft ? Number(l.sqft).toLocaleString() + " sq ft" : "sq ft " + NL} · ${l.lot ? esc(l.lot) : "lot " + NL}</dd>
-        <dt>${cat === "2gar" ? "Parking" : cat === "3flex" ? "Extra room" : "Den / office"}</dt><dd>${cat === "2gar" ? (l.parkQuote ? `<span class="quote">“${esc(l.parkQuote)}”</span>${l.parkFlag ? `<div class="meta">${esc(l.parkFlag)}</div>` : ""}` : (l.parking ? esc(l.parking) : NL)) : den}</dd>
+        <dt>EV / parking</dt><dd>${evDd}</dd>
         <dt>Available</dt><dd>${avail}</dd>
         <dt>Drive to ERAU</dt><dd>${drive ? `${drive} <span class="meta">(estimated, OSRM, no traffic)</span>` : NL}</dd>
         <dt>Deposit</dt><dd>${deposit}</dd>
         <dt>Fees</dt><dd>${(l.fees || []).length ? l.fees.map(esc).join(", ") : NL}</dd>
         <dt>Utilities</dt><dd>${utilHtml(l.utilities)}${l.utilitiesText ? `<div class="meta quote">“${esc(l.utilitiesText)}”</div>` : ""}</dd>
-        ${cat === "2gar" ? "" : `<dt>Parking</dt><dd>${l.parking ? esc(l.parking) : NL}</dd>`}
         <dt>Pets</dt><dd>${l.pets ? esc(l.pets) : NL}</dd>
         <dt>Furnished</dt><dd>${l.furnished ? esc(l.furnished) : NL}</dd>
-        <dt>Lease</dt><dd>${l.lease ? esc(String(l.lease).replace(/^leaseTerm:\s*/i, "")) : NL}</dd>
+        <dt>Lease</dt><dd>${l.lease ? esc(String(l.lease).replace(/^leaseTerm:\\s*/i, "")) : NL}</dd>
         <dt>On market</dt><dd>${dom}</dd>
         <dt>Price changes</dt><dd>${priceChanges(l)}</dd>
         <dt>Students</dt><dd>${student}</dd>
@@ -180,20 +198,22 @@
   }
 
   function filtered() {
-    const beds = $("#f-beds").value, maxRent = Number($("#f-rent").value) || null, maxDrive = Number($("#f-drive").value) || null;
-    const by = $("#f-avail").value, hideGone = $("#f-gone").checked, hideVac = $("#f-vac").checked;
+    const ev = $("#f-ev").value, typ = $("#f-type").value, maxRent = Number($("#f-rent").value) || null, maxDrive = Number($("#f-drive").value) || null;
+    const by = $("#f-avail").value, hideGone = $("#f-gone").checked, hideVac = $("#f-vac").checked, hideFlag = $("#f-flag") && $("#f-flag").checked;
     const q = $("#q").value.trim().toLowerCase();
     let list = ALL.filter((l) => {
       if (hideGone && l.status === "gone") return false;
       if (hideVac && l.vacation) return false;
-      if (beds === "5plus" && l.bedCategory === "4den") return false;
-      if (beds === "6plus" && l.bedCategory !== "6plus") return false;
-      if (beds === "4den" && l.bedCategory !== "4den") return false;
+      if (hideFlag && l.parkFlag) return false;
+      if (ev === "ev" && !(l.evTier === "ev" || /ev-charger|ev-240v|parking-outlet|carport\+outlet/.test(l.evKind || ""))) return false;
+      if (ev === "garage" && l.evTier !== "garage" && l.bedCategory !== "garage" && l.bedCategory !== "2gar") return false;
+      if (ev === "garage" && (l.evTier === "ev")) return false;
+      if (typ !== "all" && typeKey(l.propertyType) !== typ) return false;
       if (maxRent && (!l.rent || l.rent > maxRent)) return false;
       if (maxDrive && (l.driveMin == null || l.driveMin > maxDrive)) return false;
       if (by) { const a = availDate(l); if (!a || a > by) return false; }
       if (q) {
-        const blob = [l.address, l.city, l.manager, l.contact, l.descExcerpt, l.denSnippet, l.pets, l.parking].join(" ").toLowerCase();
+        const blob = [l.address, l.city, l.manager, l.contact, l.descExcerpt, l.evQuote, l.parkQuote, l.parking, l.evLabel, l.pets].join(" ").toLowerCase();
         if (!blob.includes(q)) return false;
       }
       return true;
@@ -206,7 +226,6 @@
       "rent-desc": (a, b) => num(b.rent, -1) - num(a.rent, -1),
       drive: (a, b) => num(a.driveMin, 1e9) - num(b.driveMin, 1e9),
       avail: (a, b) => (availDate(a) || "9999").localeCompare(availDate(b) || "9999"),
-      beds: (a, b) => (b.beds || 0) - (a.beds || 0) || b.score - a.score,
       new: (a, b) => (b.firstSeen || "").localeCompare(a.firstSeen || "") || b.score - a.score,
     }[s];
     return list.sort(cmp);
@@ -235,18 +254,18 @@
   function summaryHtml(l, gone) {
     const bits = [];
     bits.push(`<strong>${esc(l.address)}</strong>, ${esc(l.city || "")}`);
-    const line2 = [esc(l.bedsLabel || ""), l.baths ? esc(String(l.baths).replace(/\.0$/, "")) + " ba" : "", l.sqft ? Number(l.sqft).toLocaleString() + " sq ft" : ""].filter(Boolean).join(" · ");
+    const typ = typeLabel(l.propertyType);
+    const line2 = [esc(l.bedsLabel || "2 BR"), typ ? esc(typ) : "", l.baths ? esc(String(l.baths).replace(/\.0$/, "")) + " ba" : "", l.sqft ? Number(l.sqft).toLocaleString() + " sq ft" : ""].filter(Boolean).join(" · ");
     bits.push(`<span class="tip-rent">${money(l.rent) || "rent n/a"}</span>${l.rent ? "/mo" : ""} · ${line2}`);
+    if (l.evLabel) bits.push(esc(l.evLabel));
+    if (l.evQuote || l.parkQuote) bits.push("Listing says: “" + esc(String(l.evQuote || l.parkQuote).slice(0, 140)) + "”");
     if (l.availableRaw || l.availableIso) bits.push("Available: " + esc(l.availableRaw || l.availableIso));
     if (l.driveMin != null) bits.push(Math.round(l.driveMin) + " min est. drive to ERAU" + (l.driveMi != null ? ` (${l.driveMi} mi)` : ""));
     if (l.utilSummary) bits.push((/^utilities/i.test(l.utilSummary) ? "" : "Utilities: ") + esc(l.utilSummary));
     if (l.daysOnMarket != null) bits.push(esc(String(l.daysOnMarket)) + " days on market");
-    if (l.bedCategory === "3flex" && l.flexQuote) bits.push("Extra room: “" + esc(String(l.flexQuote).slice(0, 110)) + "”");
-    else if (l.denSnippet) bits.push("Den: " + esc(String(l.denSnippet).slice(0, 90)));
-    if (l.studentRefusal) bits.push("<em>Student note: " + esc(l.studentRefusal) + "</em>");
     if (gone) bits.push("<em>gone</em>");
-    if (l.bedCategory === "border") bits.push("<em>Borderline (not counted as a match)</em>");
-    if (l.bedCategory === "3flex") bits.push("<em>3 + extra rooms (separate list, not counted)" + (l.flexWeak ? "; borderline wording" : "") + "</em>");
+    if (l.bedCategory === "possible") bits.push("<em>Possible trickle charge — confirm an exterior outlet</em>");
+    if (l.bedCategory === "other2") bits.push("<em>Other 2 BR (shared / lot parking)</em>");
     if (l.pending) bits.push("<em>Status: pending</em>");
     const img = l.photo ? `<img class="tip-img" src="${esc(l.photo)}" alt="">` : "";
     return `<div class="tip">${img}<div>${bits.join("<br>")}</div></div>`;
@@ -255,20 +274,21 @@
   function paint(list) {
     layer.clearLayers(); markers = {};
     const pts = [[DATA.target.lat, DATA.target.lng]];
-    const showB = !$("#f-border") || $("#f-border").checked;
-    const showP3 = !$("#f-plus3") || $("#f-plus3").checked;
-    const showP2 = !$("#f-plus2") || $("#f-plus2").checked;
+    const showP = !$("#f-possible-map") || $("#f-possible-map").checked;
+    const showO = $("#f-other-map") && $("#f-other-map").checked;
     const hideGone = $("#f-gone") && $("#f-gone").checked;
-    list.concat(showB ? BORDER : [], showP3 ? PLUS3.filter((l) => !(hideGone && l.status === "gone")) : [], showP2 ? PLUS2.filter((l) => !(hideGone && l.status === "gone")) : []).forEach((l) => {
+    const extra = []
+      .concat(showP ? POSSIBLE.filter((l) => !(hideGone && l.status === "gone")) : [])
+      .concat(showO ? OTHER2.filter((l) => !(hideGone && l.status === "gone")) : []);
+    list.concat(extra).forEach((l) => {
       if (l.lat == null || l.lng == null) return;
       const gone = l.status === "gone";
-      const p3 = l.bedCategory === "3flex";
-      const p2 = l.bedCategory === "2gar";
-      const stroke = gone ? "#9a9a9a" : p3 ? P3_STROKE : p2 ? P2_STROKE : "#fff", sw = gone ? 2 : (p3 || p2) ? 2.5 : 1.5;
+      const cat = l.evTier === "ev" || /ev-charger|ev-240v|parking-outlet|carport\+outlet/.test(l.evKind || "") ? "ev" : (l.bedCategory || "other2");
+      const stroke = gone ? "#9a9a9a" : "#fff", sw = gone ? 2 : 1.5;
       const m = L.circleMarker([l.lat, l.lng], {
         radius: radius(l.rent), color: stroke, weight: sw,
-        fillColor: gone ? "#fff" : COLORS[l.bedCategory], fillOpacity: gone ? 0.6 : l.bedCategory === "border" ? 0.55 : (l.rent ? 0.85 : 0.35),
-        dashArray: l.bedCategory === "border" ? "3 3" : null,
+        fillColor: gone ? "#fff" : COLORS[cat] || COLORS.other2, fillOpacity: gone ? 0.6 : (l.rent ? 0.85 : 0.35),
+        dashArray: cat === "other2" ? "3 3" : null,
       });
       const tip = summaryHtml(l, gone);
       m.bindTooltip(tip, { direction: "top", offset: [0, -6], opacity: 1, className: "hover-tip" });
@@ -297,7 +317,7 @@
   }
 
   function flyTo(id) {
-    const l = ALL.concat(BORDER, PLUS3, PLUS2).find((x) => x.id === id);
+    const l = ALL.concat(POSSIBLE, OTHER2).find((x) => x.id === id);
     if (!l || l.lat == null) return;
     map.flyTo([l.lat, l.lng], 14, { duration: 0.8 });
     if (markers[id]) markers[id].openPopup();
@@ -312,38 +332,14 @@
     $("#src-blocked").innerHTML = "<tr><th>Source</th><th>HTTP</th><th>Result</th></tr>" +
       (DATA.blocked || []).map((b) => `<tr><td><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.source)}</a></td><td>${esc(b.http)}</td><td>${esc(b.verdict)}</td></tr>`).join("") +
       "<tr><td>Facebook Marketplace</td><td>—</td><td>skipped (login wall)</td></tr>";
-    $("#border-count").textContent = `(${BORDER.length})`;
-    $("#border-cards").innerHTML = BORDER.map(cardHtml).join("") || "<p class='meta'>None right now.</p>";
-    if ($("#plus3-cards")) {
-      const p3a = PLUS3.filter((l) => l.status === "active");
-      const weak = p3a.filter((l) => l.flexWeak).length;
-      $("#plus3-count").textContent = `${p3a.length - weak} with clear extra-room wording, ${weak} borderline${PLUS3.length > p3a.length ? `, ${PLUS3.length - p3a.length} gone` : ""}.`;
-      $("#plus3-cards").innerHTML = PLUS3.map(cardHtml).join("") || "<p class='meta'>None found yet.</p>";
-    }
-    if ($("#plus2-cards")) {
-      const p2a = PLUS2.filter((l) => l.status === "active");
-      const ng = p2a.filter((l) => l.parkKind === "garage").length;
-      const nc = p2a.filter((l) => l.parkKind === "carport+outlet").length;
-      const nf = p2a.filter((l) => l.parkFlag).length;
-      const goneN = PLUS2.length - p2a.length;
-      $("#plus2-count").textContent = `${p2a.length} listed (${ng} garage, ${nc} carport + outlet)${nf ? `, ${nf} flagged to confirm fee/assignment` : ""}${goneN ? `, ${goneN} gone` : ""}.`;
-      $("#plus2-cards").innerHTML = PLUS2.map(cardHtml).join("") || "<p class='meta'>None found yet.</p>";
-      const cp = PLUS2CP || [];
-      const wrap = $("#plus2-carport-wrap");
-      if (wrap) {
-        wrap.hidden = !cp.length;
-        if ($("#plus2-carport-count")) $("#plus2-carport-count").textContent = cp.length ? `(${cp.length})` : "";
-        if ($("#plus2-carport")) {
-          $("#plus2-carport").innerHTML = cp.length ? ("<ul>" + cp.map((x) => {
-            const d = x.driveMin != null ? `~${Math.round(x.driveMin)} min` : "drive n/a";
-            const q = x.parkQuote ? ` Listing says: “${esc(x.parkQuote)}”.` : "";
-            return `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.address)}, ${esc(x.city)}</a> — ${money(x.rent) || "rent n/a"}, ${d}.${q}</li>`;
-          }).join("") + "</ul>") : "";
-        }
-      }
-    }
+    const pa = POSSIBLE.filter((l) => l.status === "active");
+    if ($("#possible-count")) $("#possible-count").textContent = `${pa.length} listed${POSSIBLE.length > pa.length ? `, ${POSSIBLE.length - pa.length} gone` : ""}.`;
+    if ($("#possible-cards")) $("#possible-cards").innerHTML = POSSIBLE.map(cardHtml).join("") || "<p class='meta'>None found yet.</p>";
+    const oa = OTHER2.filter((l) => l.status === "active");
+    if ($("#other2-count")) $("#other2-count").textContent = `(${oa.length}${OTHER2.length > oa.length ? `, ${OTHER2.length - oa.length} gone` : ""})`;
+    if ($("#other2-cards")) $("#other2-cards").innerHTML = OTHER2.map(cardHtml).join("") || "<p class='meta'>None found yet.</p>";
     const rs = DATA.roomShares || [];
-    $("#roomshares").innerHTML = rs.length ? "<strong>Room shares (not whole-house, so not counted):</strong> " + rs.map((r) =>
+    $("#roomshares").innerHTML = rs.length ? "<strong>Room shares (not a whole unit, so not counted):</strong> " + rs.map((r) =>
       `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.address)}, ${esc(r.city)}</a>: ${esc(r.note || "")}${r.contactPhone ? " " + esc(r.contactPhone) : ""}`).join("; ") : "";
     const ex = DATA.excluded || [];
     $("#excl-count").textContent = `(${ex.length})`;
@@ -354,20 +350,18 @@
   Promise.all([loadJSON("listings.json", window.LISTINGS_DATA), loadJSON("updates.json", window.UPDATES_DATA || { entries: [] })]).then(([data, upd]) => {
     DATA = data || { listings: [], sources: [], target: { lat: 34.6162, lng: -112.4488 } };
     ALL = DATA.listings || [];
-    BORDER = DATA.borderline || [];
-    PLUS3 = DATA.plus3 || [];
-    PLUS2 = DATA.plus2 || [];
-    PLUS2CP = DATA.plus2carport || [];
+    POSSIBLE = DATA.possible || [];
+    OTHER2 = DATA.other2 || [];
     renderSummary();
     renderLog((upd && upd.entries) || []);
     renderSources();
     initMap();
     apply();
-    ["#f-beds", "#f-drive", "#f-sort", "#f-gone", "#f-vac", "#f-avail", "#f-border", "#f-plus3", "#f-plus2"].forEach((s) => $(s).addEventListener("change", apply));
-    ["#f-rent", "#q"].forEach((s) => $(s).addEventListener("input", apply));
-    $("#border-cards").addEventListener("click", (e) => { const b = e.target.closest("[data-fly]"); if (b) flyTo(b.dataset.fly); });
-    if ($("#plus3-cards")) $("#plus3-cards").addEventListener("click", (e) => { const b = e.target.closest("[data-fly]"); if (b) flyTo(b.dataset.fly); });
-    if ($("#plus2-cards")) $("#plus2-cards").addEventListener("click", (e) => { const b = e.target.closest("[data-fly]"); if (b) flyTo(b.dataset.fly); });
-    $("#cards").addEventListener("click", (e) => { const b = e.target.closest("[data-fly]"); if (b) flyTo(b.dataset.fly); });
+    ["#f-ev", "#f-type", "#f-drive", "#f-sort", "#f-gone", "#f-vac", "#f-flag", "#f-avail", "#f-possible-map", "#f-other-map"].forEach((s) => { const el = $(s); if (el) el.addEventListener("change", apply); });
+    ["#f-rent", "#q"].forEach((s) => { const el = $(s); if (el) el.addEventListener("input", apply); });
+    ["#cards", "#possible-cards", "#other2-cards"].forEach((s) => {
+      const el = $(s);
+      if (el) el.addEventListener("click", (e) => { const b = e.target.closest("[data-fly]"); if (b) flyTo(b.dataset.fly); });
+    });
   });
 })();

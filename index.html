@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prescott house hunt — 5+ BR near Embry-Riddle</title>
+  <title>Prescott rental hunt — 2 BR with EV charging near Embry-Riddle</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -13,13 +13,13 @@
 <body>
   <a class="skip" href="#listings">Skip to listings</a>
   <header class="nav">
-    <div class="brand">Prescott house hunt<small>ERAU Prescott · Prescott · Prescott Valley · Chino Valley · Williamson Valley</small></div>
+    <div class="brand">Prescott rental hunt<small>2 bedrooms · EV charging preferred · ERAU Prescott</small></div>
     <nav class="nav-links">
       <a href="#map-sec">Map</a>
       <a href="#log">Daily updates</a>
-      <a href="#listings">Houses</a>
-      <a href="#plus3">3 + extra rooms</a>
-      <a href="#plus2">2 BR + garage</a>
+      <a href="#listings">EV-ready</a>
+      <a href="#possible">Possible trickle charge</a>
+      <a href="#other2">Other 2 BR</a>
       <a href="#sources">Sources</a>
       <a href="#excluded">Excluded</a>
     </nav>
@@ -27,15 +27,16 @@
 
   <section class="hero">
     <div>
-      <div class="kicker">Whole-house rental · move-in ~1 Dec 2026</div>
-      <h1>A house for five near Embry-Riddle.</h1>
+      <div class="kicker">2-bedroom rental · move-in ~1 Dec 2026 · EV charging preferred</div>
+      <h1>A 2-bedroom near Embry-Riddle, with a place to charge an EV.</h1>
       <p class="lede">
-        Whole-house rentals with <strong>5+ bedrooms</strong>, or <strong>4 bedrooms plus a den / office / bonus room / loft</strong>
-        when the listing itself says so. A separate list (not counted) shows <strong>3-bedroom houses whose listing names an extra room</strong>
-        (den, office, study, loft, bonus room, casita, finished basement, second family room). Another separate list (not counted) shows
-        <strong>2-bedroom rentals</strong> — houses, apartments, condos, townhomes or duplexes — with a <strong>garage</strong>, or a
-        <strong>carport the listing says has an electrical outlet or EV charger</strong>. They drive, so anything within <strong>~25 min</strong> of campus is preferred; up to ~35 min is kept and marked far.
-        Budget reference was about <strong>$2,900/mo</strong> for 4–5 BR (shown, never filtered).
+        Houses, townhomes, condos, duplexes and apartments with <strong>2 bedrooms</strong>, within about
+        <strong>35 minutes</strong> of campus (under <strong>~25 min</strong> preferred). The main list is
+        <strong>EV-ready</strong>: the listing names an <strong>EV charger, 240V / NEMA 14-50, or a parking outlet</strong>,
+        or it has a <strong>private garage</strong> (a standard 120V outlet for Level 1 trickle charging is typical — still confirm it).
+        A carport counts as EV-ready only when the listing itself mentions an outlet or charger.
+        A second list covers carports and driveways where trickle charging <em>might</em> be possible
+        (confirm an exterior outlet and that the landlord is OK with it). Other 2-bedroom rentals with only shared or lot parking are kept, collapsed, at the bottom.
       </p>
       <p class="lede small" id="as-of">Loading data…</p>
     </div>
@@ -60,49 +61,54 @@
   <section id="map-sec">
     <div class="section-head">
       <h2>Map</h2>
-      <p><strong>Color = bedrooms</strong>, <strong>dot size = monthly rent</strong>. Orange dots with a dark ring are the separate 3 BR + extra room list. Blue dots with a dark ring are the separate 2 BR + garage (or carport + outlet) list. Hover a dot for a summary; click it for a link to the full card. Drive times are estimated with the OSRM public router (free-flow, no traffic).</p>
+      <p><strong>Color = EV-charging tier</strong>, <strong>dot size = monthly rent</strong>. Hover a dot for a summary; click it for a link to the full card (the map does not auto-scroll). Drive times are estimated with the OSRM public router (free-flow, no traffic).</p>
     </div>
     <div id="map"></div>
     <div class="map-legend">
-      <span><i class="dot c6"></i>6+ BR</span>
-      <span><i class="dot c5"></i>5 BR</span>
-      <span><i class="dot c4"></i>4 + den (per listing)</span>
-      <span><i class="dot border"></i>borderline (4 BR + family room / casita, not counted)</span>
-      <span><i class="dot p3"></i>3 + extra room (per listing, not counted)</span>
-      <span><i class="dot p2"></i>2 BR + garage / carport + outlet (not counted)</span>
+      <span><i class="dot ev"></i>EV charger / outlet (stated)</span>
+      <span><i class="dot garage"></i>Private garage</span>
+      <span><i class="dot possible"></i>Carport / driveway (confirm outlet)</span>
+      <span><i class="dot other2"></i>Other 2 BR (shared / lot)</span>
       <span><i class="dot gone"></i>gone</span>
       <span class="sep">Size:</span>
-      <span><i class="dot sz s1"></i>≤ $2,500</span>
-      <span><i class="dot sz s2"></i>~$3,000</span>
-      <span><i class="dot sz s3"></i>$4,500+</span>
+      <span><i class="dot sz s1"></i>≤ $1,600</span>
+      <span><i class="dot sz s2"></i>~$2,000</span>
+      <span><i class="dot sz s3"></i>$2,800+</span>
       <span><i class="dot sz s0"></i>rent not listed</span>
       <span><i class="dot erau"></i>Embry-Riddle</span>
-      <label class="check"><input id="f-border" type="checkbox" checked /> show borderline</label>
-      <label class="check"><input id="f-plus3" type="checkbox" checked /> show 3 + extra rooms</label>
-      <label class="check"><input id="f-plus2" type="checkbox" checked /> show 2 BR + garage</label>
+      <label class="check"><input id="f-possible-map" type="checkbox" checked /> show possible trickle charge</label>
+      <label class="check"><input id="f-other-map" type="checkbox" /> show other 2 BR</label>
     </div>
   </section>
 
   <section id="log">
     <div class="section-head">
       <h2>Daily updates</h2>
-      <p>One post per refresh, newest first: new houses that fit, price changes, listings that disappeared, and a short market note.</p>
+      <p>One post per refresh, newest first: the switch to this 2-bedroom EV-friendly search, new EV-ready places, price changes, listings that disappeared, and a short market note.</p>
     </div>
     <div id="log-feed"></div>
   </section>
 
   <section id="listings">
     <div class="section-head">
-      <h2>Houses</h2>
-      <p>Everything here comes from the listing text. Anything not stated says <em>not listed</em>. Confirm all of it with the landlord before you apply. <span id="count"></span></p>
+      <h2>EV-ready 2-bedrooms</h2>
+      <p>Explicit EV charger / 240V / parking outlet, a private garage, or a carport the listing says has an outlet. Anything not stated in the listing says <em>not listed</em>. Confirm charging access with the landlord before you apply. <span id="count"></span></p>
     </div>
     <div class="controls">
-      <label>Bedrooms
-        <select id="f-beds">
-          <option value="all">All matches</option>
-          <option value="5plus">5+ BR only</option>
-          <option value="6plus">6+ BR only</option>
-          <option value="4den">4 + den only</option>
+      <label>EV / parking
+        <select id="f-ev">
+          <option value="all">All EV-ready</option>
+          <option value="ev">EV charger / outlet only</option>
+          <option value="garage">Private garage only</option>
+        </select>
+      </label>
+      <label>Property type
+        <select id="f-type">
+          <option value="all">All types</option>
+          <option value="house">House</option>
+          <option value="town">Townhome / duplex</option>
+          <option value="condo">Condo</option>
+          <option value="apt">Apartment</option>
         </select>
       </label>
       <label>Max rent
@@ -121,57 +127,35 @@
       </label>
       <label class="check"><input id="f-gone" type="checkbox" checked /> Hide gone</label>
       <label class="check"><input id="f-vac" type="checkbox" /> Hide vacation rentals</label>
+      <label class="check"><input id="f-flag" type="checkbox" /> Hide fee / waitlist flags</label>
       <label>Sort
         <select id="f-sort">
-          <option value="score">Best fit</option>
+          <option value="score">Best fit (EV + drive + date)</option>
           <option value="rent">Rent: low → high</option>
           <option value="rent-desc">Rent: high → low</option>
           <option value="drive">Drive: shortest</option>
           <option value="avail">Available: soonest</option>
-          <option value="beds">Bedrooms: most</option>
           <option value="new">Newest first seen</option>
         </select>
       </label>
-      <input class="search" id="q" type="search" placeholder="Search street, manager, notes…" />
+      <input class="search" id="q" type="search" placeholder="Search street, manager, EV wording…" />
     </div>
     <div class="cards" id="cards"></div>
   </section>
 
-  <section id="plus3">
+  <section id="possible">
     <div class="section-head">
-      <h2>3 bedrooms + extra room</h2>
-      <p>Whole houses with 3 true bedrooms where the listing itself names an extra room (den, office, study, loft, bonus/flex room, casita or guest house,
-        finished basement, second family room, rec/game room). The quoted listing text is on each card. These are a separate list: they are
-        <strong>not counted</strong> in the matches or the top picks. Same rules otherwise: students/roommates OK, no vacation or short-term rentals,
-        ≤ 25 min preferred and up to ~35 min kept and marked far. Confirm with the landlord that the room can be used as a bedroom. <span id="plus3-count"></span></p>
+      <h2>Possible trickle charge</h2>
+      <p>Carports with no outlet mentioned, or houses / townhomes / duplexes with a driveway or off-street parking where an exterior 120V outlet <em>may</em> be reachable. These are not on the main list. Confirm an exterior outlet and that the landlord is OK with trickle charging. <span id="possible-count"></span></p>
     </div>
-    <div class="cards" id="plus3-cards"></div>
+    <div class="cards" id="possible-cards"></div>
   </section>
 
-  <section id="plus2">
-    <div class="section-head">
-      <h2>2 bedrooms with garage</h2>
-      <p>Houses, apartments, condos, townhomes or duplexes with 2 bedrooms where the listing itself states a
-        <strong>garage</strong> (attached, detached, 1-car, 2-car and similar), or a <strong>carport with an electrical outlet, EV charger or plug</strong>
-        at or near the carport. A plain carport, a parking space, or a carport with no mentioned outlet does not qualify.
-        Garage parking that is only “available for a fee” or on a waitlist is included but flagged — confirm it comes with the unit.
-        These are a separate list: they are <strong>not counted</strong> in the matches or the top picks. Same commute rules:
-        students/roommates OK, no vacation or short-term rentals, no 55+ communities, ≤ 25 min preferred and up to ~35 min kept and marked far.
-        <span id="plus2-count"></span></p>
-    </div>
-    <div class="cards" id="plus2-cards"></div>
-    <details class="panel" id="plus2-carport-wrap" hidden>
-      <summary><strong>Plain carports nearby (no stated outlet — not in the group)</strong> <span id="plus2-carport-count"></span></summary>
-      <p class="meta">These mention a carport but not an electrical outlet or EV charger at it, so they are not in the list above. Shown only when they are within about 25 minutes, in case that is useful as a backup.</p>
-      <div id="plus2-carport"></div>
-    </details>
-  </section>
-
-  <section id="borderline">
+  <section id="other2">
     <details class="panel">
-      <summary><strong>Borderline: 4 BR + family room / casita</strong> <span id="border-count"></span></summary>
-      <p class="meta">Four true bedrooms plus a family room, upstairs living room, great room or casita that roommates might convert. Not counted as matches; shown on the map in muted grey-blue. Confirm with the landlord that using the room as a bedroom is allowed.</p>
-      <div class="cards" id="border-cards"></div>
+      <summary><strong>Other 2-bedroom rentals</strong> <span id="other2-count"></span></summary>
+      <p class="meta">Typically apartments or condos with only shared or uncovered lot parking and no mention of an EV charger, outlet or garage. Kept so nothing useful is lost, but separated so they do not drown out EV-friendly options.</p>
+      <div class="cards" id="other2-cards"></div>
     </details>
   </section>
 
@@ -189,20 +173,20 @@
   <section id="excluded">
     <details class="panel">
       <summary><strong>Checked but excluded</strong> <span id="excl-count"></span></summary>
-      <p class="meta">3-bedroom houses are only shown when the listing names an extra room (others are skipped, not listed here). 4-bedroom houses whose listing does not mention a den/office/bonus room/loft, listings that refuse students, per-room rentals, and anything over ~35 min from campus.</p>
+      <p class="meta">Listings that refuse students, per-room rentals, vacation or short-term stays, 55+ communities, and anything over ~35 min from campus. Studios and 1-bedroom or 3+ bedroom places are skipped, not listed here.</p>
       <p class="meta" id="roomshares"></p>
       <table id="excl"></table>
     </details>
   </section>
 
   <footer>
-    Static site, rebuilt by a daily refresh script. Rents, availability and policies change fast. Check the source listing and get everything in writing.
+    Static site, rebuilt by a daily refresh script. Rents, availability, parking and policies change fast. Check the source listing and get EV charging access in writing.
     Drive times are estimates from the OSRM public router (OpenStreetMap data, no traffic). Leaflet via unpkg · map tiles © OpenStreetMap contributors.
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="listings-data.js?v=2026-11-25-2br"></script>
-  <script src="updates-data.js?v=2026-11-25-2br"></script>
+  <script src="listings-data.js?v=2026-11-30-2br-ev"></script>
+  <script src="updates-data.js?v=2026-11-30-2br-ev"></script>
   <script src="app.js"></script>
 </body>
 </html>

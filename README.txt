@@ -1,15 +1,19 @@
-Prescott house hunt (ERAU Prescott, move-in ~Dec 1 2026)
-=========================================================
+Prescott rental hunt (2 bedrooms, EV charging preferred, ERAU Prescott, move-in ~Dec 1 2026)
+============================================================================================
 
 Static site, no build step, no API keys. Live copy: https://krystianwalec.github.io/prescott-rentals/
 
 Open locally: double-click index.html (data is embedded in listings-data.js / updates-data.js, so it works
 from file://), or run `python3 -m http.server 8000` in this folder and open http://localhost:8000/.
 
+The main list is 2-bedroom rentals with EV-charging options (explicit charger/outlet, or a private garage).
+A second list covers carports and driveways where trickle charging may be possible (confirm an outlet).
+Other 2-bedroom rentals with only shared or lot parking are in a collapsed section.
+
 Files
 -----
 index.html, styles.css, app.js     page, style, logic (Leaflet + OpenStreetMap map, cards, filters, daily-updates blog)
-listings.json / listings-data.js    current + gone listings, sources status, excluded list (same data twice)
+listings.json / listings-data.js    EV-ready listings, possible trickle-charge group, other 2 BR, sources, excluded
 updates.json / updates-data.js      one post per daily refresh (new / price changes / gone / market note)
 .nojekyll                           GitHub Pages serves files as-is
 

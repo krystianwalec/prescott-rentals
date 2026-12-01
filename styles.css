@@ -275,3 +275,17 @@ details summary { cursor: pointer; font-size: 18px; }
 .badge.b2 { background: #dbeafe; color: #1a365d; }
 #plus2 .cards { margin-top: 1rem; }
 #plus2-carport-wrap { margin-top: 1.25rem; }
+
+
+/* 2 BR EV-charging tiers (2026-11-30) */
+.dot.ev { background: #145c3e; }
+.dot.garage { background: #2b6cb0; }
+.dot.possible { background: #d4a017; }
+.dot.other2 { background: #8a94a6; border: 1px dashed #4b5566; }
+.badge.bev { background: #d7efe4; color: #145c3e; }
+.badge.bgar { background: #dbeafe; color: #1a365d; }
+.badge.bposs { background: #f6e7b8; color: #6a5208; }
+.badge.bother { background: #e3e7ee; color: #3d4757; }
+#possible .cards, #other2 .cards { margin-top: 1rem; }
+.stat:nth-child(5) { background: #2a3f73; }
+.stat:nth-child(6) { background: #6b5b4a; }
