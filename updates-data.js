@@ -1,6 +1,85 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-12-01",
+   "title": "2 new EV-ready rentals, 1 price change, 3 gone, 2 back on the market — 56 EV-ready 2-bedrooms",
+   "lede": "Today's refresh found 2 new EV-ready rentals, 1 price change, 3 gone, 2 back on the market. Top of the list is still 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 1 browser pass (2 BR, read-only): Realtor.com blocked; other sites partial. 2 new 2 BR entries (2789 Brooks Range Rd $2,400; 414 W Leroux St $2,000); everything else was already tracked.",
+   "browser": [],
+   "possible": [
+    {
+     "text": "401 N.Virginia St, Prescott: Carport / driveway (confirm outlet), $1,500, 15 min to ERAU; listing says: \"off-street parking\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://www.craigslist.org/view/d/prescott-bedroom-bath-apartment-home/7pmQnN9nxedLBfuW6oxVub"
+    }
+   ],
+   "new": [
+    {
+     "text": "3128 N  Main St # 583, Prescott Valley — EV charger / outlet, $1,625, 16 min to ERAU, availability not listed; listing says: \"…areas, social clubroom, game room, business center, coffee bar, EV charging stations, and a pet park and spa\"",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    },
+    {
+     "text": "830 First Street, Prescott — Private garage, $1,795, 13 min to ERAU, available around dec 1 (ideal); listing says: \"Attached one car garage with additional one car parking spot\"",
+     "href": "https://www.craigslist.org/view/d/prescott-prescott-two-bdrm-two-and-half/5xe6GSoHstc2mavqXtMS22"
+    }
+   ],
+   "changed": [
+    {
+     "text": "3161 Willow Creek Road, Prescott: $1,525 → $1,360 (down $165)",
+     "href": "https://www.rentable.co/prescott-az/prescott-view-apartments"
+    },
+    {
+     "text": "1281 Tanglewood Rd, Prescott is listed again ($2,195)",
+     "href": "https://www.rentable.co/prescott-az/haisley-homestead-in-prescott-hoa-comp-hold"
+    },
+    {
+     "text": "4701 N Norman Rd, Prescott Valley is listed again ($1,400)",
+     "href": "https://www.rentable.co/prescott-valley-az/4701-n-norman-rd"
+    }
+   ],
+   "gone": [
+    {
+     "text": "7733 E Spouse Dr APT A, Prescott Valley (2 BR · garage, last $1,500) no longer shows on Zillow",
+     "href": "https://www.zillow.com/homedetails/7733-E-Spouse-Dr-APT-A-Prescott-Valley-AZ-86314/460823573_zpid/"
+    },
+    {
+     "text": "3128 N  Main St # 565, Prescott Valley (2 BR · EV charger, last $1,625) no longer shows on Zillow, Redfin",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    },
+    {
+     "text": "4701 N Norman Rd. - Unit A, Prescott Valley (2 BR · garage, last $1,400) no longer shows on Rent Right (AppFolio)",
+     "href": "https://rentrightms.appfolio.com/listings/detail/4e663904-4bf3-475f-84a5-eef82cb20408"
+    }
+   ],
+   "reclassified": [],
+   "top": [
+    {
+     "text": "8424 E Stevens Dr #1-2, Prescott Valley, APARTMENT — EV charger / outlet, $1,699, 18 min to ERAU, available around dec 1 (ideal); listing says: \"EV charger friendly - Large driveway - Master bedroom has private bath\"",
+     "href": "https://www.zillow.com/homedetails/8424-E-Stevens-Dr-1-2-Prescott-Valley-AZ-86314/463961754_zpid/"
+    },
+    {
+     "text": "2715 College Heights Rd, Prescott, SINGLE FAMILY — Private garage, $1,980, 7 min to ERAU, available around dec 1 (ideal); listing says: \"New fixtures and two car garage, very close to shopping and downtown Prescott\"",
+     "href": "https://www.zillow.com/homedetails/2715-College-Heights-Rd-Prescott-AZ-86301/8738881_zpid/"
+    },
+    {
+     "text": "1296 Deadwood Lane, Prescott — Private garage, $2,100, 6 min to ERAU, available around dec 1 (ideal); listing says: \"Attached 1-Car Garage with Additional Storage Space\"",
+     "href": "https://rentrightms.appfolio.com/listings/detail/86b48697-1eb3-4403-87b2-aa94675cab14"
+    }
+   ],
+   "market": "56 2-bedroom rentals are on the main (EV-ready) list: 7 with an explicit EV charger, 240V/NEMA outlet or parking outlet in the listing, 49 with a private garage (Level 1 trickle charge is typical; confirm the outlet). Asking rents run $1,050–$5,800, median $1,694. 56 are within 25 min; 38 list a move-in date in the Dec 1 window. 50 more may allow trickle charging from a carport or driveway (confirm an exterior outlet). 71 other 2-bedroom rentals (typically shared or lot parking) are listed separately.",
+   "counts": {
+    "active": 56,
+    "evExplicit": 7,
+    "garage": 49,
+    "possible": 50,
+    "other2": 71,
+    "new": 2,
+    "changed": 1,
+    "gone": 3,
+    "reclassified": 0,
+    "pending": 0,
+    "switch": false
+   }
+  },
+  {
    "date": "2026-11-30",
    "title": "Search switched to 2-bedroom, EV-friendly — 55 EV-ready",
    "lede": "The search switched today from 4–5 bedroom houses to 2-bedroom rentals (houses, townhomes, condos, duplexes and apartments), ranked by EV-charging options, including trickle charge from an ordinary outlet. The earlier 4–5 bedroom and 3-bedroom lists are no longer updated (the history stays in earlier posts). 55 places are on the main EV-ready list (7 with an explicit EV charger or parking outlet, 48 with a private garage). 51 more may allow trickle charging from a carport or driveway — confirm an exterior outlet and that the landlord is OK with it. The closest strong fit right now is 3161 Willow Creek Road, Prescott (2 BR · EV charger, $1,525, about 5 min to campus).",
