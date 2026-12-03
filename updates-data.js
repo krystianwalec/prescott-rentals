@@ -1,6 +1,126 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-12-03",
+   "title": "5 new EV-ready rentals, 6 price changes, 3 gone, 1 reclassified — 55 EV-ready 2-bedrooms",
+   "lede": "Today's refresh found 5 new EV-ready rentals, 6 price changes, 3 gone, 1 reclassified. Top of the list is now 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 3 browser pass (2 BR, read-only): all sources loaded (partial aggregator pages). 28 new 2 BR entries, 1 price change; no gone.",
+   "browser": [],
+   "possible": [
+    {
+     "text": "1 Bar Heart Dr Unit 1, Prescott, APARTMENT: Carport / driveway (confirm outlet), $2,395, 7 min to ERAU; listing says: \"Additional perks include free carport parking and access to a shared community Jacuzzi\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://www.zillow.com/homedetails/1-Bar-Heart-Dr-UNIT-1-Prescott-AZ-86301/457970857_zpid/"
+    },
+    {
+     "text": "605 Alder St #A, Prescott, SINGLE FAMILY: Carport / driveway (confirm outlet), $1,500, 15 min to ERAU; listing says: \"Enjoy the back patio, mature landscaping, and convenient off-street parking.- 896 sq\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://www.zillow.com/homedetails/605-Alder-St-A-Prescott-AZ-86301/466444277_zpid/"
+    }
+   ],
+   "new": [
+    {
+     "text": "1371 Loren Dr #1, Prescott, TOWNHOUSE — Private garage, $2,200, 15 min to ERAU, availability not listed; listing says: \"Beautiful 2-bedroom 2 bath 2 car garage, townhome just a short drive to downtown\"",
+     "href": "https://www.zillow.com/homedetails/1371-Loren-Dr-1-Prescott-AZ-86305/454849401_zpid/"
+    },
+    {
+     "text": "935 Gail Gardner Way, Prescott, SINGLE FAMILY — Private garage, $1,450, 12 min to ERAU, available 2027-01-05: after mid-dec target; listing says: \"Special Features: 1 Car Garage Information provided is deemed reliable but not guaranteed\"",
+     "href": "https://www.rentable.co/prescott-az/apply-now-935-gail-gardner"
+    },
+    {
+     "text": "1518 Shoup St Unit C, Prescott, APARTMENT — Private garage, $2,000, 13 min to ERAU, available around dec 1 (ideal); listing says: \"Parking: 3 Attached Garage spaces\"",
+     "href": "https://www.zillow.com/homedetails/1518-Shoup-St-UNIT-C-Prescott-AZ-86305/2058246356_zpid/"
+    },
+    {
+     "text": "3830 N  Windsong Dr # 6207, Prescott Valley — EV charger / outlet, $1,478, 16 min to ERAU, availability not listed; listing says: \"Electric Vehicle Charging Stations\"",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/the-crossings-at-windsong/CjbBN3/"
+    },
+    {
+     "text": "3128 N  Main St # 283, Prescott Valley — EV charger / outlet, $1,575, 16 min to ERAU, availability not listed; listing says: \"…areas, social clubroom, game room, business center, coffee bar, EV charging stations, and a pet park and spa\"",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    }
+   ],
+   "changed": [
+    {
+     "text": "5395 Granite Dells Pkwy # N8, Prescott: $1,699 → $1,749 (up $50)",
+     "href": "https://www.zillow.com/apartments/prescott-az/havenly-prescott/Cvg8QM/"
+    },
+    {
+     "text": "408 Aspen St, Prescott (possible trickle charge, confirm outlet): $2,100 → $2,000 (down $100)",
+     "href": "https://www.zillow.com/homedetails/408-Aspen-St-Prescott-AZ-86303/8742967_zpid/"
+    },
+    {
+     "text": "3470 Lee Cir #327, Prescott (other 2 BR, not EV-ready): $2,200 → $2,250 (up $50)",
+     "href": "https://www.zillow.com/apartments/prescott-az/winfield-at-the-ranch/CkB9c5/"
+    },
+    {
+     "text": "339 N Rush St, Prescott (other 2 BR, not EV-ready): $1,395 → $1,295 (down $100)",
+     "href": "https://www.zillow.com/apartments/prescott-az/339-n-rush-st/5XqyGC/"
+    },
+    {
+     "text": "720 E Willis St, Prescott (other 2 BR, not EV-ready): $1,075 → $995 (down $80)",
+     "href": "https://www.rentable.co/prescott-az/720-e-willis-st"
+    },
+    {
+     "text": "1004 E Goodwin St, Prescott (other 2 BR, not EV-ready): $1,445 → $1,225 (down $220)",
+     "href": "https://www.rentable.co/prescott-az/1004-e-goodwin-st"
+    }
+   ],
+   "gone": [
+    {
+     "text": "3830 N  Windsong Dr # 6204, Prescott Valley (2 BR · EV charger, last $1,478) no longer shows on Zillow, Redfin",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/the-crossings-at-windsong/CjbBN3/"
+    },
+    {
+     "text": "3128 N  Main St # 113, Prescott Valley (2 BR · EV charger, last $1,575) no longer shows on Zillow, Redfin",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    },
+    {
+     "text": "3818 Vickie Ct #A, Prescott Valley (2 BR · garage, last $1,395) no longer shows on Zillow, Redfin",
+     "href": "https://www.zillow.com/homedetails/3818-Vickie-Ct-A-Prescott-Valley-AZ-86314/465677491_zpid/"
+    },
+    {
+     "text": "1298 N Tapadero Dr APT B, Dewey (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $1,600) no longer shows on Zillow",
+     "href": "https://www.zillow.com/homedetails/1298-N-Tapadero-Dr-APT-B-Dewey-AZ-86327/2104229011_zpid/"
+    },
+    {
+     "text": "2252 W Mountain Laurel Rd, Prescott (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $2,200) no longer shows on Zillow",
+     "href": "https://www.zillow.com/homedetails/2252-W-Mountain-Laurel-Rd-Prescott-AZ-86303/8742091_zpid/"
+    }
+   ],
+   "reclassified": [
+    {
+     "text": "8507 E Leigh Dr, Prescott Valley (2 BR · garage, $1,450): moved to other 2-bedroom rentals (no garage / stated outlet)",
+     "href": "https://www.rentable.co/prescott-valley-az/8507-e-leigh-dr"
+    }
+   ],
+   "top": [
+    {
+     "text": "8424 E Stevens Dr #1-2, Prescott Valley, APARTMENT — EV charger / outlet, $1,699, 18 min to ERAU, available around dec 1 (ideal); listing says: \"EV charger friendly - Large driveway - Master bedroom has private bath\"",
+     "href": "https://www.zillow.com/homedetails/8424-E-Stevens-Dr-1-2-Prescott-Valley-AZ-86314/463961754_zpid/"
+    },
+    {
+     "text": "2715 College Heights Rd, Prescott, SINGLE FAMILY — Private garage, $1,980, 7 min to ERAU, available around dec 1 (ideal); listing says: \"New fixtures and two car garage, very close to shopping and downtown Prescott\"",
+     "href": "https://www.zillow.com/homedetails/2715-College-Heights-Rd-Prescott-AZ-86301/8738881_zpid/"
+    },
+    {
+     "text": "1296 Deadwood Lane, Prescott — Private garage, $2,100, 6 min to ERAU, available around dec 1 (ideal); listing says: \"Attached 1-Car Garage with Additional Storage Space\"",
+     "href": "https://rentrightms.appfolio.com/listings/detail/86b48697-1eb3-4403-87b2-aa94675cab14"
+    }
+   ],
+   "market": "55 2-bedroom rentals are on the main (EV-ready) list: 7 with an explicit EV charger, 240V/NEMA outlet or parking outlet in the listing, 48 with a private garage (Level 1 trickle charge is typical; confirm the outlet). Asking rents run $1,050–$5,800, median $1,699. 54 are within 25 min; 35 list a move-in date in the Dec 1 window. 47 more may allow trickle charging from a carport or driveway (confirm an exterior outlet). 84 other 2-bedroom rentals (typically shared or lot parking) are listed separately.",
+   "counts": {
+    "active": 55,
+    "evExplicit": 7,
+    "garage": 48,
+    "possible": 47,
+    "other2": 84,
+    "new": 5,
+    "changed": 6,
+    "gone": 3,
+    "reclassified": 1,
+    "pending": 0,
+    "switch": false
+   }
+  },
+  {
    "date": "2026-12-02",
    "title": "1 new EV-ready rental, 3 price changes, 2 gone, 1 back on the market, 2 reclassified — 54 EV-ready 2-bedrooms",
    "lede": "Today's refresh found 1 new EV-ready rental, 3 price changes, 2 gone, 1 back on the market, 2 reclassified. Top of the list is now 5395 Granite Dells Pkwy # G9, Prescott at $1,699. Dec 2 browser pass (2 BR, read-only): all sources loaded (partial aggregator pages). 11 new 2 BR entries; no gone.",
