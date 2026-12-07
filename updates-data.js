@@ -1,6 +1,76 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-12-07",
+   "title": "2 new EV-ready rentals, 2 price changes, 1 gone, 1 back on the market — 56 EV-ready 2-bedrooms",
+   "lede": "Today's refresh found 2 new EV-ready rentals, 2 price changes, 1 gone, 1 back on the market. Top of the list is now 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 7 browser pass (2 BR): 1 new aggregator-only entry (7607 E Addis Ave #B, Prescott Valley $1,700, Trulia); direct sites unchanged; no gone.",
+   "browser": [],
+   "possible": [],
+   "new": [
+    {
+     "text": "7607 E Addis Ave APT B, Prescott Valley, APARTMENT — Private garage, $1,700, 13 min to ERAU, available around dec 1 (ideal); listing says: \"Attached single-car garage\"",
+     "href": "https://www.zillow.com/homedetails/7607-E-Addis-Ave-APT-B-Prescott-Valley-AZ-86314/466959341_zpid/"
+    },
+    {
+     "text": "747 Gail Gardner, Prescott — Private garage, $2,700, 13 min to ERAU, availability not listed; listing says: \"2 bedroom, 1.5 bath, Spacious living room and Den with large wood fireplace- Comfortable Office behind two car garage- tandem carport, work area and waterproof shed\"",
+     "href": "https://www.craigslist.org/view/d/prescott-bedroom-15-bath-large-compound/cfwu5QZKxVwHSeVZXXSCod"
+    }
+   ],
+   "changed": [
+    {
+     "text": "3830 N  Windsong Dr # 6204, Prescott Valley: $1,657 → $1,607 (down $50)",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/the-crossings-at-windsong/CjbBN3/"
+    },
+    {
+     "text": "3128 N  Main St # 583, Prescott Valley: $1,625 → $1,575 (down $50)",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    },
+    {
+     "text": "3128 N  Main St # 583, Prescott Valley is listed again ($1,575)",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    }
+   ],
+   "gone": [
+    {
+     "text": "3128 N  Main St # 211, Prescott Valley (2 BR · EV charger, last $1,575) no longer shows on Zillow, Redfin",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/legado-apartments/CdKHrK/"
+    },
+    {
+     "text": "953 Fair St, Prescott (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $1,925) no longer shows on Zillow",
+     "href": "https://www.zillow.com/homedetails/953-Fair-St-Prescott-AZ-86305/8744984_zpid/"
+    }
+   ],
+   "reclassified": [],
+   "top": [
+    {
+     "text": "8424 E Stevens Dr #1-2, Prescott Valley, APARTMENT — EV charger / outlet, $1,699, 18 min to ERAU, available around dec 1 (ideal); listing says: \"EV charger friendly - Large driveway - Master bedroom has private bath\"",
+     "href": "https://www.zillow.com/homedetails/8424-E-Stevens-Dr-1-2-Prescott-Valley-AZ-86314/463961754_zpid/"
+    },
+    {
+     "text": "2715 College Heights Rd, Prescott, SINGLE FAMILY — Private garage, $1,980, 7 min to ERAU, available around dec 1 (ideal); listing says: \"New fixtures and two car garage, very close to shopping and downtown Prescott\"",
+     "href": "https://www.zillow.com/homedetails/2715-College-Heights-Rd-Prescott-AZ-86301/8738881_zpid/"
+    },
+    {
+     "text": "1296 Deadwood Lane, Prescott — Private garage, $2,100, 6 min to ERAU, available around dec 1 (ideal); listing says: \"Attached 1-Car Garage with Additional Storage Space\"",
+     "href": "https://rentrightms.appfolio.com/listings/detail/86b48697-1eb3-4403-87b2-aa94675cab14"
+    }
+   ],
+   "market": "56 2-bedroom rentals are on the main (EV-ready) list: 7 with an explicit EV charger, 240V/NEMA outlet or parking outlet in the listing, 49 with a private garage (Level 1 trickle charge is typical; confirm the outlet). Asking rents run $1,050–$5,800, median $1,694. 55 are within 25 min; 37 list a move-in date in the Dec 1 window. 39 more may allow trickle charging from a carport or driveway (confirm an exterior outlet). 80 other 2-bedroom rentals (typically shared or lot parking) are listed separately.",
+   "counts": {
+    "active": 56,
+    "evExplicit": 7,
+    "garage": 49,
+    "possible": 39,
+    "other2": 80,
+    "new": 2,
+    "changed": 2,
+    "gone": 1,
+    "reclassified": 0,
+    "pending": 0,
+    "switch": false
+   }
+  },
+  {
    "date": "2026-12-06",
    "title": "3 new EV-ready rentals, 1 price change, 1 gone, 1 reclassified — 54 EV-ready 2-bedrooms",
    "lede": "Today's refresh found 3 new EV-ready rentals, 1 price change, 1 gone, 1 reclassified. Top of the list is now 5395 Granite Dells Pkwy # N8, Prescott at $1,749. A separate browser pass of Peak (www) unchanged, Pierce PM 21 listings unchanged, ERAU unchanged, Apartments.com (40 of 108), HotPads, Trulia (7 cards), Zillow, Realtor.com (sites that block automated fetching) added 1 more EV-ready rental.",
