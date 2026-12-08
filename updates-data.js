@@ -1,6 +1,93 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-12-08",
+   "title": "1 new EV-ready rental, 3 price changes, 3 gone — 54 EV-ready 2-bedrooms",
+   "lede": "Today's refresh found 1 new EV-ready rental, 3 price changes, 3 gone. Top of the list is still 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 8 browser pass (2 BR): 1 new aggregator entry not previously tracked (4849 N Judy Ct #2, Prescott Valley $1,750, Trulia/Zumper); direct sites unchanged; no confirmed gone.",
+   "browser": [],
+   "possible": [
+    {
+     "text": "564 1st Street - Unit D, Prescott: Carport / driveway (confirm outlet), $1,100, 13 min to ERAU; listing says: \"One off-street parking space\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://rentrightms.appfolio.com/listings/detail/3ea97151-ef9a-44eb-a037-88e9d489fc04"
+    },
+    {
+     "text": "3175 N Greg Dr #2, Prescott Valley, APARTMENT: Carport / driveway (confirm outlet), $1,495, 19 min to ERAU; listing says: \"Disclosure: Parking is a carport style and not a garage\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://www.zillow.com/apartments/prescott-valley-az/3175-n-greg-dr/9Tr86Y/"
+    }
+   ],
+   "new": [
+    {
+     "text": "4849 N Judy Ct Unit 2, Prescott Valley, APARTMENT — Private garage, $1,750, 16 min to ERAU, available around dec 1 (ideal); listing says: \"…and out, spacious backyard with new artificial grass and rock, one car garage, washer and dryer hook up, and over a thousand square feet of living space\"",
+     "href": "https://www.rentable.co/prescott-valley-az/beautiful-remodeled-2-bed-2-bath-home-in-prescott-valley"
+    }
+   ],
+   "changed": [
+    {
+     "text": "2820 W Road 4 N, CHINO VALLEY (possible trickle charge, confirm outlet): $1,795 → $1,695 (down $100)",
+     "href": "https://www.zillow.com/homedetails/2820-W-Road-4-N-Chino-Valley-AZ-86323/111181766_zpid/"
+    },
+    {
+     "text": "3147 Willow Creek Road, Prescott (possible trickle charge, confirm outlet): $1,819 → $1,785 (down $34)",
+     "href": "https://www.rentable.co/prescott-az/willow-creek-apartments"
+    },
+    {
+     "text": "3160 Cascades Dr Unit 16G, Prescott (other 2 BR, not EV-ready): $1,900 → $1,850 (down $50)",
+     "href": "https://www.redfin.com/AZ/Prescott/3160-Cascades-Dr-86301/unit-16G/home/123216169"
+    }
+   ],
+   "gone": [
+    {
+     "text": "8401 East Greg Court - 4, Prescott Valley (2 BR · garage, last $1,050) no longer shows on Bear Creek PMG (Buildium), Craigslist, Zillow",
+     "href": "https://bearcreekpmg.managebuilding.com/Resident/public/rentals/94885"
+    },
+    {
+     "text": "Superstition Lane, Prescott Valley (2 BR · garage, last $1,600) no longer shows on Craigslist",
+     "href": "https://www.craigslist.org/view/d/prescott-valley-superstition-lane-bear/n7XEgvxmSwhrXe2ELZ5oGY"
+    },
+    {
+     "text": "747 Gail Gardner, Prescott (2 BR · garage, last $2,700) no longer shows on Craigslist",
+     "href": "https://www.craigslist.org/view/d/prescott-bedroom-15-bath-large-compound/cfwu5QZKxVwHSeVZXXSCod"
+    },
+    {
+     "text": "2535 Willow Creek Rd, Prescott (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $2,100) no longer shows on Zillow",
+     "href": "https://www.zillow.com/homedetails/2535-Willow-Creek-Rd-Prescott-AZ-86301/8748500_zpid/"
+    },
+    {
+     "text": "Tracy Drive, Prescott Valley (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $1,750) no longer shows on Craigslist",
+     "href": "https://www.craigslist.org/view/d/prescott-valley-tracy-drive-bear-creek/8wtjmxXZJVJEFb1FpxMAKg"
+    }
+   ],
+   "reclassified": [],
+   "top": [
+    {
+     "text": "8424 E Stevens Dr #1-2, Prescott Valley, APARTMENT — EV charger / outlet, $1,699, 18 min to ERAU, available around dec 1 (ideal); listing says: \"EV charger friendly - Large driveway - Master bedroom has private bath\"",
+     "href": "https://www.zillow.com/homedetails/8424-E-Stevens-Dr-1-2-Prescott-Valley-AZ-86314/463961754_zpid/"
+    },
+    {
+     "text": "2715 College Heights Rd, Prescott, SINGLE FAMILY — Private garage, $1,980, 7 min to ERAU, available around dec 1 (ideal); listing says: \"New fixtures and two car garage, very close to shopping and downtown Prescott\"",
+     "href": "https://www.zillow.com/homedetails/2715-College-Heights-Rd-Prescott-AZ-86301/8738881_zpid/"
+    },
+    {
+     "text": "1296 Deadwood Lane, Prescott — Private garage, $2,100, 6 min to ERAU, available around dec 1 (ideal); listing says: \"Attached 1-Car Garage with Additional Storage Space\"",
+     "href": "https://rentrightms.appfolio.com/listings/detail/86b48697-1eb3-4403-87b2-aa94675cab14"
+    }
+   ],
+   "market": "54 2-bedroom rentals are on the main (EV-ready) list: 7 with an explicit EV charger, 240V/NEMA outlet or parking outlet in the listing, 47 with a private garage (Level 1 trickle charge is typical; confirm the outlet). Asking rents run $1,100–$5,800, median $1,695. 53 are within 25 min; 36 list a move-in date in the Dec 1 window. 38 more may allow trickle charging from a carport or driveway (confirm an exterior outlet). 85 other 2-bedroom rentals (typically shared or lot parking) are listed separately.",
+   "counts": {
+    "active": 54,
+    "evExplicit": 7,
+    "garage": 47,
+    "possible": 38,
+    "other2": 85,
+    "new": 1,
+    "changed": 3,
+    "gone": 3,
+    "reclassified": 0,
+    "pending": 0,
+    "switch": false
+   }
+  },
+  {
    "date": "2026-12-07",
    "title": "2 new EV-ready rentals, 2 price changes, 1 gone, 1 back on the market — 56 EV-ready 2-bedrooms",
    "lede": "Today's refresh found 2 new EV-ready rentals, 2 price changes, 1 gone, 1 back on the market. Top of the list is now 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 7 browser pass (2 BR): 1 new aggregator-only entry (7607 E Addis Ave #B, Prescott Valley $1,700, Trulia); direct sites unchanged; no gone.",
