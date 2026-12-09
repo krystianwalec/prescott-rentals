@@ -1,6 +1,90 @@
 window.UPDATES_DATA = {
  "entries": [
   {
+   "date": "2026-12-09",
+   "title": "4 new EV-ready rentals, 1 price change, 2 back on the market, 1 reclassified — 59 EV-ready 2-bedrooms",
+   "lede": "Today's refresh found 4 new EV-ready rentals, 1 price change, 2 back on the market, 1 reclassified. Top of the list is still 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 9 browser pass (2 BR): Peak added 9615 E Lakeshore Dr Unit A, Prescott Valley $1,395 (previously gone since Dec 5); Pierce and ERAU 2BR unchanged; aggregators show new 436 Joseph St #A/#B Prescott $2,000 plus 3350 N Yavapai Ct #2 and 7051 E Pueblo Ave #B (also found by the scripted fetch).",
+   "browser": [],
+   "possible": [
+    {
+     "text": "9615 E Lakeshore Dr, Prescott Valley, APARTMENT: Carport / driveway (confirm outlet), $1,395, 20 min to ERAU; listing says: \"You'll also appreciate the convenience of covered carport parking and washer and dryer hookups, so you can bring your own laundry appliances\" [confirm: Confirm an exterior 120V outlet is reachable and that the landlord is OK with trickle charging.]",
+     "href": "https://www.rentable.co/prescott-valley-az/9615-e-lakeshore-dr"
+    }
+   ],
+   "new": [
+    {
+     "text": "6296 Barn Owl Ave, Prescott, SINGLE FAMILY — Private garage, $2,220, 7 min to ERAU, availability not listed; listing says: \"Two car garage with beautifully landscaped yard\"",
+     "href": "https://www.zillow.com/homedetails/6296-Barn-Owl-Ave-Prescott-AZ-86305/338475847_zpid/?altId=100066001_ffd23d220347f6fb1a34f949da18d009e0bcf25eddbe4473b282549c91dcb4cb"
+    },
+    {
+     "text": "3350 N Yavapai Ct #2, Prescott Valley, SINGLE FAMILY — Private garage, $1,444, 19 min to ERAU, available around dec 1 (ideal); listing says: \"This spacious unit comes with a 1 car garage, fully fenced rear yard, washer and dryer hook up, all appliances and more\"",
+     "href": "https://www.zillow.com/homedetails/3350-N-Yavapai-Ct-2-Prescott-Valley-AZ-86314/466996681_zpid/"
+    },
+    {
+     "text": "8507 E Leigh Dr, Prescott Valley — Private garage, $1,395, 18 min to ERAU, available 2026-12-25: after mid-dec target; listing says: \"Attached one car garage\"",
+     "href": "https://www.rentable.co/prescott-valley-az/8507-e-leigh-dr"
+    },
+    {
+     "text": "7051 E Pueblo Ave APT B, Prescott Valley, APARTMENT — Private garage, $1,550, 16 min to ERAU, available 2027-01-01: after mid-dec target; listing says: \"2 bedroom 2 bath 2 car garage\"",
+     "href": "https://www.zillow.com/homedetails/7051-E-Pueblo-Ave-APT-B-Prescott-Valley-AZ-86314/467008557_zpid/"
+    }
+   ],
+   "changed": [
+    {
+     "text": "3147 Willow Creek Road, Prescott (possible trickle charge, confirm outlet): $1,785 → $1,819 (up $34)",
+     "href": "https://www.rentable.co/prescott-az/willow-creek-apartments"
+    },
+    {
+     "text": "747 Gail Gardner, Prescott is listed again ($2,700)",
+     "href": "https://www.craigslist.org/view/d/prescott-bedroom-15-bath-large-compound/cfwu5QZKxVwHSeVZXXSCod"
+    },
+    {
+     "text": "8401 East Greg Court - 4, Prescott Valley is listed again ($1,050)",
+     "href": "https://bearcreekpmg.managebuilding.com/Resident/public/rentals/94885"
+    }
+   ],
+   "gone": [
+    {
+     "text": "3081 N Yavapai, Prescott Valley (possible trickle charge, confirm outlet) (2 BR · carport / driveway (confirm outlet), last $1,400) no longer shows on Craigslist",
+     "href": "https://www.craigslist.org/view/d/prescott-valley-quiet-upstairs/9upuPkcDrYZMtDzYb71edP"
+    }
+   ],
+   "reclassified": [
+    {
+     "text": "1281 Tanglewood Rd, Prescott (2 BR · garage, $2,195): moved to other 2-bedroom rentals (no garage / stated outlet)",
+     "href": "https://www.redfin.com/AZ/Prescott/1281-Tanglewood-Rd-86303/home/123682821"
+    }
+   ],
+   "top": [
+    {
+     "text": "8424 E Stevens Dr #1-2, Prescott Valley, APARTMENT — EV charger / outlet, $1,699, 18 min to ERAU, available around dec 1 (ideal); listing says: \"EV charger friendly - Large driveway - Master bedroom has private bath\"",
+     "href": "https://www.zillow.com/homedetails/8424-E-Stevens-Dr-1-2-Prescott-Valley-AZ-86314/463961754_zpid/"
+    },
+    {
+     "text": "2715 College Heights Rd, Prescott, SINGLE FAMILY — Private garage, $1,980, 7 min to ERAU, available around dec 1 (ideal); listing says: \"New fixtures and two car garage, very close to shopping and downtown Prescott\"",
+     "href": "https://www.zillow.com/homedetails/2715-College-Heights-Rd-Prescott-AZ-86301/8738881_zpid/"
+    },
+    {
+     "text": "6162 Harvest Moon Ave, Prescott, SINGLE FAMILY — Private garage, $2,150, 6 min to ERAU, available around dec 1 (ideal); listing says: \"Enjoy central A/C, natural gas heating, a private fenced backyard, covered patio, low-maintenance landscaping, and a 2-car garage\"",
+     "href": "https://www.zillow.com/homedetails/6162-Harvest-Moon-Ave-Prescott-AZ-86305/319962155_zpid/"
+    }
+   ],
+   "market": "59 2-bedroom rentals are on the main (EV-ready) list: 7 with an explicit EV charger, 240V/NEMA outlet or parking outlet in the listing, 52 with a private garage (Level 1 trickle charge is typical; confirm the outlet). Asking rents run $1,050–$5,800, median $1,694. 58 are within 25 min; 37 list a move-in date in the Dec 1 window. 39 more may allow trickle charging from a carport or driveway (confirm an exterior outlet). 81 other 2-bedroom rentals (typically shared or lot parking) are listed separately.",
+   "counts": {
+    "active": 59,
+    "evExplicit": 7,
+    "garage": 52,
+    "possible": 39,
+    "other2": 81,
+    "new": 4,
+    "changed": 1,
+    "gone": 0,
+    "reclassified": 1,
+    "pending": 0,
+    "switch": false
+   }
+  },
+  {
    "date": "2026-12-08",
    "title": "1 new EV-ready rental, 3 price changes, 3 gone — 54 EV-ready 2-bedrooms",
    "lede": "Today's refresh found 1 new EV-ready rental, 3 price changes, 3 gone. Top of the list is still 8424 E Stevens Dr #1-2, Prescott Valley at $1,699. Dec 8 browser pass (2 BR): 1 new aggregator entry not previously tracked (4849 N Judy Ct #2, Prescott Valley $1,750, Trulia/Zumper); direct sites unchanged; no confirmed gone.",
